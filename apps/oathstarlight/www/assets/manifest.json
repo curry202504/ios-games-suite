@@ -1,0 +1,2927 @@
+{
+  "generatedAt": "2026-12-05T10:54:00.047Z",
+  "assets": {
+    "en_bandit_f0": {
+      "path": "./assets/en_bandit_f0.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_bandit_f1": {
+      "path": "./assets/en_bandit_f1.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_bandit_f2": {
+      "path": "./assets/en_bandit_f2.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_bandit_f3": {
+      "path": "./assets/en_bandit_f3.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_bat_f0": {
+      "path": "./assets/en_bat_f0.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_bat_f1": {
+      "path": "./assets/en_bat_f1.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_bat_f2": {
+      "path": "./assets/en_bat_f2.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_bat_f3": {
+      "path": "./assets/en_bat_f3.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_boss_cardinal_f0": {
+      "path": "./assets/en_boss_cardinal_f0.png",
+      "width": 136,
+      "height": 136,
+      "category": "enemy"
+    },
+    "en_boss_cardinal_f1": {
+      "path": "./assets/en_boss_cardinal_f1.png",
+      "width": 136,
+      "height": 136,
+      "category": "enemy"
+    },
+    "en_boss_cardinal_f2": {
+      "path": "./assets/en_boss_cardinal_f2.png",
+      "width": 136,
+      "height": 136,
+      "category": "enemy"
+    },
+    "en_boss_cardinal_f3": {
+      "path": "./assets/en_boss_cardinal_f3.png",
+      "width": 136,
+      "height": 136,
+      "category": "enemy"
+    },
+    "en_boss_frost_dragon_f0": {
+      "path": "./assets/en_boss_frost_dragon_f0.png",
+      "width": 136,
+      "height": 136,
+      "category": "enemy"
+    },
+    "en_boss_frost_dragon_f1": {
+      "path": "./assets/en_boss_frost_dragon_f1.png",
+      "width": 136,
+      "height": 136,
+      "category": "enemy"
+    },
+    "en_boss_frost_dragon_f2": {
+      "path": "./assets/en_boss_frost_dragon_f2.png",
+      "width": 136,
+      "height": 136,
+      "category": "enemy"
+    },
+    "en_boss_frost_dragon_f3": {
+      "path": "./assets/en_boss_frost_dragon_f3.png",
+      "width": 136,
+      "height": 136,
+      "category": "enemy"
+    },
+    "en_boss_golem_f0": {
+      "path": "./assets/en_boss_golem_f0.png",
+      "width": 136,
+      "height": 136,
+      "category": "enemy"
+    },
+    "en_boss_golem_f1": {
+      "path": "./assets/en_boss_golem_f1.png",
+      "width": 136,
+      "height": 136,
+      "category": "enemy"
+    },
+    "en_boss_golem_f2": {
+      "path": "./assets/en_boss_golem_f2.png",
+      "width": 136,
+      "height": 136,
+      "category": "enemy"
+    },
+    "en_boss_golem_f3": {
+      "path": "./assets/en_boss_golem_f3.png",
+      "width": 136,
+      "height": 136,
+      "category": "enemy"
+    },
+    "en_boss_harpy_queen_f0": {
+      "path": "./assets/en_boss_harpy_queen_f0.png",
+      "width": 136,
+      "height": 136,
+      "category": "enemy"
+    },
+    "en_boss_harpy_queen_f1": {
+      "path": "./assets/en_boss_harpy_queen_f1.png",
+      "width": 136,
+      "height": 136,
+      "category": "enemy"
+    },
+    "en_boss_harpy_queen_f2": {
+      "path": "./assets/en_boss_harpy_queen_f2.png",
+      "width": 136,
+      "height": 136,
+      "category": "enemy"
+    },
+    "en_boss_harpy_queen_f3": {
+      "path": "./assets/en_boss_harpy_queen_f3.png",
+      "width": 136,
+      "height": 136,
+      "category": "enemy"
+    },
+    "en_boss_mech_angel_f0": {
+      "path": "./assets/en_boss_mech_angel_f0.png",
+      "width": 136,
+      "height": 136,
+      "category": "enemy"
+    },
+    "en_boss_mech_angel_f1": {
+      "path": "./assets/en_boss_mech_angel_f1.png",
+      "width": 136,
+      "height": 136,
+      "category": "enemy"
+    },
+    "en_boss_mech_angel_f2": {
+      "path": "./assets/en_boss_mech_angel_f2.png",
+      "width": 136,
+      "height": 136,
+      "category": "enemy"
+    },
+    "en_boss_mech_angel_f3": {
+      "path": "./assets/en_boss_mech_angel_f3.png",
+      "width": 136,
+      "height": 136,
+      "category": "enemy"
+    },
+    "en_boss_pharaoh_f0": {
+      "path": "./assets/en_boss_pharaoh_f0.png",
+      "width": 136,
+      "height": 136,
+      "category": "enemy"
+    },
+    "en_boss_pharaoh_f1": {
+      "path": "./assets/en_boss_pharaoh_f1.png",
+      "width": 136,
+      "height": 136,
+      "category": "enemy"
+    },
+    "en_boss_pharaoh_f2": {
+      "path": "./assets/en_boss_pharaoh_f2.png",
+      "width": 136,
+      "height": 136,
+      "category": "enemy"
+    },
+    "en_boss_pharaoh_f3": {
+      "path": "./assets/en_boss_pharaoh_f3.png",
+      "width": 136,
+      "height": 136,
+      "category": "enemy"
+    },
+    "en_boss_shadowwolf_f0": {
+      "path": "./assets/en_boss_shadowwolf_f0.png",
+      "width": 136,
+      "height": 136,
+      "category": "enemy"
+    },
+    "en_boss_shadowwolf_f1": {
+      "path": "./assets/en_boss_shadowwolf_f1.png",
+      "width": 136,
+      "height": 136,
+      "category": "enemy"
+    },
+    "en_boss_shadowwolf_f2": {
+      "path": "./assets/en_boss_shadowwolf_f2.png",
+      "width": 136,
+      "height": 136,
+      "category": "enemy"
+    },
+    "en_boss_shadowwolf_f3": {
+      "path": "./assets/en_boss_shadowwolf_f3.png",
+      "width": 136,
+      "height": 136,
+      "category": "enemy"
+    },
+    "en_boss_siren_f0": {
+      "path": "./assets/en_boss_siren_f0.png",
+      "width": 136,
+      "height": 136,
+      "category": "enemy"
+    },
+    "en_boss_siren_f1": {
+      "path": "./assets/en_boss_siren_f1.png",
+      "width": 136,
+      "height": 136,
+      "category": "enemy"
+    },
+    "en_boss_siren_f2": {
+      "path": "./assets/en_boss_siren_f2.png",
+      "width": 136,
+      "height": 136,
+      "category": "enemy"
+    },
+    "en_boss_siren_f3": {
+      "path": "./assets/en_boss_siren_f3.png",
+      "width": 136,
+      "height": 136,
+      "category": "enemy"
+    },
+    "en_boss_treant_f0": {
+      "path": "./assets/en_boss_treant_f0.png",
+      "width": 136,
+      "height": 136,
+      "category": "enemy"
+    },
+    "en_boss_treant_f1": {
+      "path": "./assets/en_boss_treant_f1.png",
+      "width": 136,
+      "height": 136,
+      "category": "enemy"
+    },
+    "en_boss_treant_f2": {
+      "path": "./assets/en_boss_treant_f2.png",
+      "width": 136,
+      "height": 136,
+      "category": "enemy"
+    },
+    "en_boss_treant_f3": {
+      "path": "./assets/en_boss_treant_f3.png",
+      "width": 136,
+      "height": 136,
+      "category": "enemy"
+    },
+    "en_boss_void_devourer_f0": {
+      "path": "./assets/en_boss_void_devourer_f0.png",
+      "width": 136,
+      "height": 136,
+      "category": "enemy"
+    },
+    "en_boss_void_devourer_f1": {
+      "path": "./assets/en_boss_void_devourer_f1.png",
+      "width": 136,
+      "height": 136,
+      "category": "enemy"
+    },
+    "en_boss_void_devourer_f2": {
+      "path": "./assets/en_boss_void_devourer_f2.png",
+      "width": 136,
+      "height": 136,
+      "category": "enemy"
+    },
+    "en_boss_void_devourer_f3": {
+      "path": "./assets/en_boss_void_devourer_f3.png",
+      "width": 136,
+      "height": 136,
+      "category": "enemy"
+    },
+    "en_boss_void_lord_f0": {
+      "path": "./assets/en_boss_void_lord_f0.png",
+      "width": 136,
+      "height": 136,
+      "category": "enemy"
+    },
+    "en_boss_void_lord_f1": {
+      "path": "./assets/en_boss_void_lord_f1.png",
+      "width": 136,
+      "height": 136,
+      "category": "enemy"
+    },
+    "en_boss_void_lord_f2": {
+      "path": "./assets/en_boss_void_lord_f2.png",
+      "width": 136,
+      "height": 136,
+      "category": "enemy"
+    },
+    "en_boss_void_lord_f3": {
+      "path": "./assets/en_boss_void_lord_f3.png",
+      "width": 136,
+      "height": 136,
+      "category": "enemy"
+    },
+    "en_boss_void_lord3_f0": {
+      "path": "./assets/en_boss_void_lord3_f0.png",
+      "width": 136,
+      "height": 136,
+      "category": "enemy"
+    },
+    "en_boss_void_lord3_f1": {
+      "path": "./assets/en_boss_void_lord3_f1.png",
+      "width": 136,
+      "height": 136,
+      "category": "enemy"
+    },
+    "en_boss_void_lord3_f2": {
+      "path": "./assets/en_boss_void_lord3_f2.png",
+      "width": 136,
+      "height": 136,
+      "category": "enemy"
+    },
+    "en_boss_void_lord3_f3": {
+      "path": "./assets/en_boss_void_lord3_f3.png",
+      "width": 136,
+      "height": 136,
+      "category": "enemy"
+    },
+    "en_dark_knight_f0": {
+      "path": "./assets/en_dark_knight_f0.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_dark_knight_f1": {
+      "path": "./assets/en_dark_knight_f1.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_dark_knight_f2": {
+      "path": "./assets/en_dark_knight_f2.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_dark_knight_f3": {
+      "path": "./assets/en_dark_knight_f3.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_gargoyle_f0": {
+      "path": "./assets/en_gargoyle_f0.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_gargoyle_f1": {
+      "path": "./assets/en_gargoyle_f1.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_gargoyle_f2": {
+      "path": "./assets/en_gargoyle_f2.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_gargoyle_f3": {
+      "path": "./assets/en_gargoyle_f3.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_goblin_f0": {
+      "path": "./assets/en_goblin_f0.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_goblin_f1": {
+      "path": "./assets/en_goblin_f1.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_goblin_f2": {
+      "path": "./assets/en_goblin_f2.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_goblin_f3": {
+      "path": "./assets/en_goblin_f3.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_griffin_f0": {
+      "path": "./assets/en_griffin_f0.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_griffin_f1": {
+      "path": "./assets/en_griffin_f1.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_griffin_f2": {
+      "path": "./assets/en_griffin_f2.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_griffin_f3": {
+      "path": "./assets/en_griffin_f3.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_harpy_f0": {
+      "path": "./assets/en_harpy_f0.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_harpy_f1": {
+      "path": "./assets/en_harpy_f1.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_harpy_f2": {
+      "path": "./assets/en_harpy_f2.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_harpy_f3": {
+      "path": "./assets/en_harpy_f3.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_kobold_f0": {
+      "path": "./assets/en_kobold_f0.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_kobold_f1": {
+      "path": "./assets/en_kobold_f1.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_kobold_f2": {
+      "path": "./assets/en_kobold_f2.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_kobold_f3": {
+      "path": "./assets/en_kobold_f3.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_mushroom_f0": {
+      "path": "./assets/en_mushroom_f0.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_mushroom_f1": {
+      "path": "./assets/en_mushroom_f1.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_mushroom_f2": {
+      "path": "./assets/en_mushroom_f2.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_mushroom_f3": {
+      "path": "./assets/en_mushroom_f3.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_skeleton_f0": {
+      "path": "./assets/en_skeleton_f0.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_skeleton_f1": {
+      "path": "./assets/en_skeleton_f1.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_skeleton_f2": {
+      "path": "./assets/en_skeleton_f2.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_skeleton_f3": {
+      "path": "./assets/en_skeleton_f3.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_sky_mech_f0": {
+      "path": "./assets/en_sky_mech_f0.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_sky_mech_f1": {
+      "path": "./assets/en_sky_mech_f1.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_sky_mech_f2": {
+      "path": "./assets/en_sky_mech_f2.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_sky_mech_f3": {
+      "path": "./assets/en_sky_mech_f3.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_slime_f0": {
+      "path": "./assets/en_slime_f0.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_slime_f1": {
+      "path": "./assets/en_slime_f1.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_slime_f2": {
+      "path": "./assets/en_slime_f2.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_slime_f3": {
+      "path": "./assets/en_slime_f3.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_spider_f0": {
+      "path": "./assets/en_spider_f0.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_spider_f1": {
+      "path": "./assets/en_spider_f1.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_spider_f2": {
+      "path": "./assets/en_spider_f2.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_spider_f3": {
+      "path": "./assets/en_spider_f3.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_void_horror_f0": {
+      "path": "./assets/en_void_horror_f0.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_void_horror_f1": {
+      "path": "./assets/en_void_horror_f1.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_void_horror_f2": {
+      "path": "./assets/en_void_horror_f2.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_void_horror_f3": {
+      "path": "./assets/en_void_horror_f3.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_wolf_f0": {
+      "path": "./assets/en_wolf_f0.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_wolf_f1": {
+      "path": "./assets/en_wolf_f1.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_wolf_f2": {
+      "path": "./assets/en_wolf_f2.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_wolf_f3": {
+      "path": "./assets/en_wolf_f3.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_wyvern_f0": {
+      "path": "./assets/en_wyvern_f0.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_wyvern_f1": {
+      "path": "./assets/en_wyvern_f1.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_wyvern_f2": {
+      "path": "./assets/en_wyvern_f2.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_wyvern_f3": {
+      "path": "./assets/en_wyvern_f3.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "fia_battle_f0": {
+      "path": "./assets/fia_battle_f0.png",
+      "width": 80,
+      "height": 92,
+      "category": "battle"
+    },
+    "fia_battle_f1": {
+      "path": "./assets/fia_battle_f1.png",
+      "width": 80,
+      "height": 92,
+      "category": "battle"
+    },
+    "fia_battle_f2": {
+      "path": "./assets/fia_battle_f2.png",
+      "width": 80,
+      "height": 92,
+      "category": "battle"
+    },
+    "fia_battle_f3": {
+      "path": "./assets/fia_battle_f3.png",
+      "width": 80,
+      "height": 92,
+      "category": "battle"
+    },
+    "garon_battle_f0": {
+      "path": "./assets/garon_battle_f0.png",
+      "width": 80,
+      "height": 92,
+      "category": "battle"
+    },
+    "garon_battle_f1": {
+      "path": "./assets/garon_battle_f1.png",
+      "width": 80,
+      "height": 92,
+      "category": "battle"
+    },
+    "garon_battle_f2": {
+      "path": "./assets/garon_battle_f2.png",
+      "width": 80,
+      "height": 92,
+      "category": "battle"
+    },
+    "garon_battle_f3": {
+      "path": "./assets/garon_battle_f3.png",
+      "width": 80,
+      "height": 92,
+      "category": "battle"
+    },
+    "iris_battle_f0": {
+      "path": "./assets/iris_battle_f0.png",
+      "width": 80,
+      "height": 92,
+      "category": "battle"
+    },
+    "iris_battle_f1": {
+      "path": "./assets/iris_battle_f1.png",
+      "width": 80,
+      "height": 92,
+      "category": "battle"
+    },
+    "iris_battle_f2": {
+      "path": "./assets/iris_battle_f2.png",
+      "width": 80,
+      "height": 92,
+      "category": "battle"
+    },
+    "iris_battle_f3": {
+      "path": "./assets/iris_battle_f3.png",
+      "width": 80,
+      "height": 92,
+      "category": "battle"
+    },
+    "leo_battle_f0": {
+      "path": "./assets/leo_battle_f0.png",
+      "width": 80,
+      "height": 92,
+      "category": "battle"
+    },
+    "leo_battle_f1": {
+      "path": "./assets/leo_battle_f1.png",
+      "width": 80,
+      "height": 92,
+      "category": "battle"
+    },
+    "leo_battle_f2": {
+      "path": "./assets/leo_battle_f2.png",
+      "width": 80,
+      "height": 92,
+      "category": "battle"
+    },
+    "leo_battle_f3": {
+      "path": "./assets/leo_battle_f3.png",
+      "width": 80,
+      "height": 92,
+      "category": "battle"
+    },
+    "mira_battle_f0": {
+      "path": "./assets/mira_battle_f0.png",
+      "width": 80,
+      "height": 92,
+      "category": "battle"
+    },
+    "mira_battle_f1": {
+      "path": "./assets/mira_battle_f1.png",
+      "width": 80,
+      "height": 92,
+      "category": "battle"
+    },
+    "mira_battle_f2": {
+      "path": "./assets/mira_battle_f2.png",
+      "width": 80,
+      "height": 92,
+      "category": "battle"
+    },
+    "mira_battle_f3": {
+      "path": "./assets/mira_battle_f3.png",
+      "width": 80,
+      "height": 92,
+      "category": "battle"
+    },
+    "rok_battle_f0": {
+      "path": "./assets/rok_battle_f0.png",
+      "width": 80,
+      "height": 92,
+      "category": "battle"
+    },
+    "rok_battle_f1": {
+      "path": "./assets/rok_battle_f1.png",
+      "width": 80,
+      "height": 92,
+      "category": "battle"
+    },
+    "rok_battle_f2": {
+      "path": "./assets/rok_battle_f2.png",
+      "width": 80,
+      "height": 92,
+      "category": "battle"
+    },
+    "rok_battle_f3": {
+      "path": "./assets/rok_battle_f3.png",
+      "width": 80,
+      "height": 92,
+      "category": "battle"
+    },
+    "sain_battle_f0": {
+      "path": "./assets/sain_battle_f0.png",
+      "width": 80,
+      "height": 92,
+      "category": "battle"
+    },
+    "sain_battle_f1": {
+      "path": "./assets/sain_battle_f1.png",
+      "width": 80,
+      "height": 92,
+      "category": "battle"
+    },
+    "sain_battle_f2": {
+      "path": "./assets/sain_battle_f2.png",
+      "width": 80,
+      "height": 92,
+      "category": "battle"
+    },
+    "sain_battle_f3": {
+      "path": "./assets/sain_battle_f3.png",
+      "width": 80,
+      "height": 92,
+      "category": "battle"
+    },
+    "seraphina_battle_f0": {
+      "path": "./assets/seraphina_battle_f0.png",
+      "width": 80,
+      "height": 92,
+      "category": "battle"
+    },
+    "seraphina_battle_f1": {
+      "path": "./assets/seraphina_battle_f1.png",
+      "width": 80,
+      "height": 92,
+      "category": "battle"
+    },
+    "seraphina_battle_f2": {
+      "path": "./assets/seraphina_battle_f2.png",
+      "width": 80,
+      "height": 92,
+      "category": "battle"
+    },
+    "seraphina_battle_f3": {
+      "path": "./assets/seraphina_battle_f3.png",
+      "width": 80,
+      "height": 92,
+      "category": "battle"
+    },
+    "bg_castle": {
+      "path": "./assets/bg_castle.png",
+      "width": 640,
+      "height": 360,
+      "category": "background"
+    },
+    "bg_city": {
+      "path": "./assets/bg_city.png",
+      "width": 640,
+      "height": 360,
+      "category": "background"
+    },
+    "bg_coast": {
+      "path": "./assets/bg_coast.png",
+      "width": 640,
+      "height": 360,
+      "category": "background"
+    },
+    "bg_desert": {
+      "path": "./assets/bg_desert.png",
+      "width": 640,
+      "height": 360,
+      "category": "background"
+    },
+    "bg_forest": {
+      "path": "./assets/bg_forest.png",
+      "width": 640,
+      "height": 360,
+      "category": "background"
+    },
+    "bg_forge": {
+      "path": "./assets/bg_forge.png",
+      "width": 640,
+      "height": 360,
+      "category": "background"
+    },
+    "bg_grass": {
+      "path": "./assets/bg_grass.png",
+      "width": 640,
+      "height": 360,
+      "category": "background"
+    },
+    "bg_lake": {
+      "path": "./assets/bg_lake.png",
+      "width": 640,
+      "height": 360,
+      "category": "background"
+    },
+    "bg_mine": {
+      "path": "./assets/bg_mine.png",
+      "width": 640,
+      "height": 360,
+      "category": "background"
+    },
+    "bg_ship": {
+      "path": "./assets/bg_ship.png",
+      "width": 640,
+      "height": 360,
+      "category": "background"
+    },
+    "bg_sky": {
+      "path": "./assets/bg_sky.png",
+      "width": 640,
+      "height": 360,
+      "category": "background"
+    },
+    "bg_snow": {
+      "path": "./assets/bg_snow.png",
+      "width": 640,
+      "height": 360,
+      "category": "background"
+    },
+    "bg_temple": {
+      "path": "./assets/bg_temple.png",
+      "width": 640,
+      "height": 360,
+      "category": "background"
+    },
+    "bg_tomb": {
+      "path": "./assets/bg_tomb.png",
+      "width": 640,
+      "height": 360,
+      "category": "background"
+    },
+    "bg_tower": {
+      "path": "./assets/bg_tower.png",
+      "width": 640,
+      "height": 360,
+      "category": "background"
+    },
+    "bg_void": {
+      "path": "./assets/bg_void.png",
+      "width": 640,
+      "height": 360,
+      "category": "background"
+    },
+    "en_boss_shadowwolf": {
+      "path": "./assets/en_boss_shadowwolf.png",
+      "width": 136,
+      "height": 136,
+      "category": "enemy"
+    },
+    "en_boss_treant": {
+      "path": "./assets/en_boss_treant.png",
+      "width": 136,
+      "height": 136,
+      "category": "enemy"
+    },
+    "fia_battle": {
+      "path": "./assets/fia_battle.png",
+      "width": 80,
+      "height": 92,
+      "category": "battle"
+    },
+    "garon_battle": {
+      "path": "./assets/garon_battle.png",
+      "width": 80,
+      "height": 92,
+      "category": "battle"
+    },
+    "iris_battle": {
+      "path": "./assets/iris_battle.png",
+      "width": 80,
+      "height": 92,
+      "category": "battle"
+    },
+    "leo_battle": {
+      "path": "./assets/leo_battle.png",
+      "width": 80,
+      "height": 92,
+      "category": "battle"
+    },
+    "mira_battle": {
+      "path": "./assets/mira_battle.png",
+      "width": 80,
+      "height": 92,
+      "category": "battle"
+    },
+    "rok_battle": {
+      "path": "./assets/rok_battle.png",
+      "width": 80,
+      "height": 92,
+      "category": "battle"
+    },
+    "en_bandit_r0": {
+      "path": "./assets/en_bandit_r0.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_bandit_r1": {
+      "path": "./assets/en_bandit_r1.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_bandit_r2": {
+      "path": "./assets/en_bandit_r2.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_bandit_r3": {
+      "path": "./assets/en_bandit_r3.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_bandit_r4": {
+      "path": "./assets/en_bandit_r4.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_bandit_r5": {
+      "path": "./assets/en_bandit_r5.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_bandit_r6": {
+      "path": "./assets/en_bandit_r6.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_bandit_r7": {
+      "path": "./assets/en_bandit_r7.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_bat_r0": {
+      "path": "./assets/en_bat_r0.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_bat_r1": {
+      "path": "./assets/en_bat_r1.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_bat_r2": {
+      "path": "./assets/en_bat_r2.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_bat_r3": {
+      "path": "./assets/en_bat_r3.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_bat_r4": {
+      "path": "./assets/en_bat_r4.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_bat_r5": {
+      "path": "./assets/en_bat_r5.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_bat_r6": {
+      "path": "./assets/en_bat_r6.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_bat_r7": {
+      "path": "./assets/en_bat_r7.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_dark_knight_r0": {
+      "path": "./assets/en_dark_knight_r0.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_dark_knight_r1": {
+      "path": "./assets/en_dark_knight_r1.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_dark_knight_r2": {
+      "path": "./assets/en_dark_knight_r2.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_dark_knight_r3": {
+      "path": "./assets/en_dark_knight_r3.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_dark_knight_r4": {
+      "path": "./assets/en_dark_knight_r4.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_dark_knight_r5": {
+      "path": "./assets/en_dark_knight_r5.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_dark_knight_r6": {
+      "path": "./assets/en_dark_knight_r6.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_dark_knight_r7": {
+      "path": "./assets/en_dark_knight_r7.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_gargoyle_r0": {
+      "path": "./assets/en_gargoyle_r0.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_gargoyle_r1": {
+      "path": "./assets/en_gargoyle_r1.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_gargoyle_r2": {
+      "path": "./assets/en_gargoyle_r2.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_gargoyle_r3": {
+      "path": "./assets/en_gargoyle_r3.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_gargoyle_r4": {
+      "path": "./assets/en_gargoyle_r4.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_gargoyle_r5": {
+      "path": "./assets/en_gargoyle_r5.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_gargoyle_r6": {
+      "path": "./assets/en_gargoyle_r6.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_gargoyle_r7": {
+      "path": "./assets/en_gargoyle_r7.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_goblin_r0": {
+      "path": "./assets/en_goblin_r0.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_goblin_r1": {
+      "path": "./assets/en_goblin_r1.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_goblin_r2": {
+      "path": "./assets/en_goblin_r2.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_goblin_r3": {
+      "path": "./assets/en_goblin_r3.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_goblin_r4": {
+      "path": "./assets/en_goblin_r4.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_goblin_r5": {
+      "path": "./assets/en_goblin_r5.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_goblin_r6": {
+      "path": "./assets/en_goblin_r6.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_goblin_r7": {
+      "path": "./assets/en_goblin_r7.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_griffin_r0": {
+      "path": "./assets/en_griffin_r0.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_griffin_r1": {
+      "path": "./assets/en_griffin_r1.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_griffin_r2": {
+      "path": "./assets/en_griffin_r2.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_griffin_r3": {
+      "path": "./assets/en_griffin_r3.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_griffin_r4": {
+      "path": "./assets/en_griffin_r4.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_griffin_r5": {
+      "path": "./assets/en_griffin_r5.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_griffin_r6": {
+      "path": "./assets/en_griffin_r6.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_griffin_r7": {
+      "path": "./assets/en_griffin_r7.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_harpy_r0": {
+      "path": "./assets/en_harpy_r0.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_harpy_r1": {
+      "path": "./assets/en_harpy_r1.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_harpy_r2": {
+      "path": "./assets/en_harpy_r2.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_harpy_r3": {
+      "path": "./assets/en_harpy_r3.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_harpy_r4": {
+      "path": "./assets/en_harpy_r4.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_harpy_r5": {
+      "path": "./assets/en_harpy_r5.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_harpy_r6": {
+      "path": "./assets/en_harpy_r6.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_harpy_r7": {
+      "path": "./assets/en_harpy_r7.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_kobold_r0": {
+      "path": "./assets/en_kobold_r0.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_kobold_r1": {
+      "path": "./assets/en_kobold_r1.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_kobold_r2": {
+      "path": "./assets/en_kobold_r2.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_kobold_r3": {
+      "path": "./assets/en_kobold_r3.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_kobold_r4": {
+      "path": "./assets/en_kobold_r4.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_kobold_r5": {
+      "path": "./assets/en_kobold_r5.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_kobold_r6": {
+      "path": "./assets/en_kobold_r6.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_kobold_r7": {
+      "path": "./assets/en_kobold_r7.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_mushroom_r0": {
+      "path": "./assets/en_mushroom_r0.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_mushroom_r1": {
+      "path": "./assets/en_mushroom_r1.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_mushroom_r2": {
+      "path": "./assets/en_mushroom_r2.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_mushroom_r3": {
+      "path": "./assets/en_mushroom_r3.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_mushroom_r4": {
+      "path": "./assets/en_mushroom_r4.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_mushroom_r5": {
+      "path": "./assets/en_mushroom_r5.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_mushroom_r6": {
+      "path": "./assets/en_mushroom_r6.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_mushroom_r7": {
+      "path": "./assets/en_mushroom_r7.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_skeleton_r0": {
+      "path": "./assets/en_skeleton_r0.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_skeleton_r1": {
+      "path": "./assets/en_skeleton_r1.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_skeleton_r2": {
+      "path": "./assets/en_skeleton_r2.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_skeleton_r3": {
+      "path": "./assets/en_skeleton_r3.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_skeleton_r4": {
+      "path": "./assets/en_skeleton_r4.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_skeleton_r5": {
+      "path": "./assets/en_skeleton_r5.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_skeleton_r6": {
+      "path": "./assets/en_skeleton_r6.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_skeleton_r7": {
+      "path": "./assets/en_skeleton_r7.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_sky_mech_r0": {
+      "path": "./assets/en_sky_mech_r0.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_sky_mech_r1": {
+      "path": "./assets/en_sky_mech_r1.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_sky_mech_r2": {
+      "path": "./assets/en_sky_mech_r2.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_sky_mech_r3": {
+      "path": "./assets/en_sky_mech_r3.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_sky_mech_r4": {
+      "path": "./assets/en_sky_mech_r4.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_sky_mech_r5": {
+      "path": "./assets/en_sky_mech_r5.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_sky_mech_r6": {
+      "path": "./assets/en_sky_mech_r6.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_sky_mech_r7": {
+      "path": "./assets/en_sky_mech_r7.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_slime_r0": {
+      "path": "./assets/en_slime_r0.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_slime_r1": {
+      "path": "./assets/en_slime_r1.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_slime_r2": {
+      "path": "./assets/en_slime_r2.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_slime_r3": {
+      "path": "./assets/en_slime_r3.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_slime_r4": {
+      "path": "./assets/en_slime_r4.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_slime_r5": {
+      "path": "./assets/en_slime_r5.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_slime_r6": {
+      "path": "./assets/en_slime_r6.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_slime_r7": {
+      "path": "./assets/en_slime_r7.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_spider_r0": {
+      "path": "./assets/en_spider_r0.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_spider_r1": {
+      "path": "./assets/en_spider_r1.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_spider_r2": {
+      "path": "./assets/en_spider_r2.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_spider_r3": {
+      "path": "./assets/en_spider_r3.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_spider_r4": {
+      "path": "./assets/en_spider_r4.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_spider_r5": {
+      "path": "./assets/en_spider_r5.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_spider_r6": {
+      "path": "./assets/en_spider_r6.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_spider_r7": {
+      "path": "./assets/en_spider_r7.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_void_horror_r0": {
+      "path": "./assets/en_void_horror_r0.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_void_horror_r1": {
+      "path": "./assets/en_void_horror_r1.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_void_horror_r2": {
+      "path": "./assets/en_void_horror_r2.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_void_horror_r3": {
+      "path": "./assets/en_void_horror_r3.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_void_horror_r4": {
+      "path": "./assets/en_void_horror_r4.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_void_horror_r5": {
+      "path": "./assets/en_void_horror_r5.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_void_horror_r6": {
+      "path": "./assets/en_void_horror_r6.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_void_horror_r7": {
+      "path": "./assets/en_void_horror_r7.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_wolf_r0": {
+      "path": "./assets/en_wolf_r0.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_wolf_r1": {
+      "path": "./assets/en_wolf_r1.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_wolf_r2": {
+      "path": "./assets/en_wolf_r2.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_wolf_r3": {
+      "path": "./assets/en_wolf_r3.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_wolf_r4": {
+      "path": "./assets/en_wolf_r4.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_wolf_r5": {
+      "path": "./assets/en_wolf_r5.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_wolf_r6": {
+      "path": "./assets/en_wolf_r6.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_wolf_r7": {
+      "path": "./assets/en_wolf_r7.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_wyvern_r0": {
+      "path": "./assets/en_wyvern_r0.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_wyvern_r1": {
+      "path": "./assets/en_wyvern_r1.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_wyvern_r2": {
+      "path": "./assets/en_wyvern_r2.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_wyvern_r3": {
+      "path": "./assets/en_wyvern_r3.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_wyvern_r4": {
+      "path": "./assets/en_wyvern_r4.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_wyvern_r5": {
+      "path": "./assets/en_wyvern_r5.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_wyvern_r6": {
+      "path": "./assets/en_wyvern_r6.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_wyvern_r7": {
+      "path": "./assets/en_wyvern_r7.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "sain_battle": {
+      "path": "./assets/sain_battle.png",
+      "width": 80,
+      "height": 92,
+      "category": "battle"
+    },
+    "seraphina_battle": {
+      "path": "./assets/seraphina_battle.png",
+      "width": 80,
+      "height": 92,
+      "category": "battle"
+    },
+    "en_goblin": {
+      "path": "./assets/en_goblin.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_bandit": {
+      "path": "./assets/en_bandit.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_skeleton": {
+      "path": "./assets/en_skeleton.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_harpy": {
+      "path": "./assets/en_harpy.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_kobold": {
+      "path": "./assets/en_kobold.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_spider": {
+      "path": "./assets/en_spider.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_griffin": {
+      "path": "./assets/en_griffin.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_gargoyle": {
+      "path": "./assets/en_gargoyle.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_sky_mech": {
+      "path": "./assets/en_sky_mech.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_wyvern": {
+      "path": "./assets/en_wyvern.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_dark_knight": {
+      "path": "./assets/en_dark_knight.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_void_horror": {
+      "path": "./assets/en_void_horror.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_slime": {
+      "path": "./assets/en_slime.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_wolf": {
+      "path": "./assets/en_wolf.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_bat": {
+      "path": "./assets/en_bat.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "en_mushroom": {
+      "path": "./assets/en_mushroom.png",
+      "width": 72,
+      "height": 72,
+      "category": "enemy"
+    },
+    "fia_portrait": {
+      "path": "./assets/fia_portrait.png",
+      "width": 96,
+      "height": 96,
+      "category": "portrait"
+    },
+    "sain_portrait": {
+      "path": "./assets/sain_portrait.png",
+      "width": 96,
+      "height": 96,
+      "category": "portrait"
+    },
+    "rok_portrait": {
+      "path": "./assets/rok_portrait.png",
+      "width": 96,
+      "height": 96,
+      "category": "portrait"
+    },
+    "seraphina_portrait": {
+      "path": "./assets/seraphina_portrait.png",
+      "width": 96,
+      "height": 96,
+      "category": "portrait"
+    },
+    "leo_portrait": {
+      "path": "./assets/leo_portrait.png",
+      "width": 96,
+      "height": 96,
+      "category": "portrait"
+    },
+    "iris_portrait": {
+      "path": "./assets/iris_portrait.png",
+      "width": 96,
+      "height": 96,
+      "category": "portrait"
+    },
+    "garon_portrait": {
+      "path": "./assets/garon_portrait.png",
+      "width": 96,
+      "height": 96,
+      "category": "portrait"
+    },
+    "mira_portrait": {
+      "path": "./assets/mira_portrait.png",
+      "width": 96,
+      "height": 96,
+      "category": "portrait"
+    },
+    "npc_portrait_woman": {
+      "path": "./assets/npc_portrait_woman.png",
+      "width": 96,
+      "height": 96,
+      "category": "portrait"
+    },
+    "npc_portrait_elder": {
+      "path": "./assets/npc_portrait_elder.png",
+      "width": 96,
+      "height": 96,
+      "category": "portrait"
+    },
+    "npc_portrait_smith": {
+      "path": "./assets/npc_portrait_smith.png",
+      "width": 96,
+      "height": 96,
+      "category": "portrait"
+    },
+    "npc_portrait_lucius": {
+      "path": "./assets/npc_portrait_lucius.png",
+      "width": 96,
+      "height": 96,
+      "category": "portrait"
+    },
+    "ow_bed": {
+      "path": "./assets/ow_bed.png",
+      "width": 36,
+      "height": 44,
+      "category": "prop"
+    },
+    "ow_bookshelf": {
+      "path": "./assets/ow_bookshelf.png",
+      "width": 36,
+      "height": 44,
+      "category": "prop"
+    },
+    "ow_well": {
+      "path": "./assets/ow_well.png",
+      "width": 36,
+      "height": 44,
+      "category": "prop"
+    },
+    "ow_lantern": {
+      "path": "./assets/ow_lantern.png",
+      "width": 36,
+      "height": 44,
+      "category": "prop"
+    },
+    "ow_chest_open": {
+      "path": "./assets/ow_chest_open.png",
+      "width": 32,
+      "height": 32,
+      "category": "prop"
+    },
+    "ow_tree": {
+      "path": "./assets/ow_tree.png",
+      "width": 48,
+      "height": 56,
+      "category": "prop"
+    },
+    "ow_house": {
+      "path": "./assets/ow_house.png",
+      "width": 96,
+      "height": 88,
+      "category": "prop"
+    },
+    "ow_gather": {
+      "path": "./assets/ow_gather.png",
+      "width": 32,
+      "height": 32,
+      "category": "prop"
+    },
+    "ow_guard": {
+      "path": "./assets/ow_guard.png",
+      "width": 36,
+      "height": 44,
+      "category": "npc"
+    },
+    "ow_merchant": {
+      "path": "./assets/ow_merchant.png",
+      "width": 36,
+      "height": 44,
+      "category": "npc"
+    },
+    "ow_smith": {
+      "path": "./assets/ow_smith.png",
+      "width": 36,
+      "height": 44,
+      "category": "npc"
+    },
+    "ow_priest": {
+      "path": "./assets/ow_priest.png",
+      "width": 36,
+      "height": 44,
+      "category": "npc"
+    },
+    "ow_lucius": {
+      "path": "./assets/ow_lucius.png",
+      "width": 36,
+      "height": 44,
+      "category": "npc"
+    },
+    "ow_apostle": {
+      "path": "./assets/ow_apostle.png",
+      "width": 36,
+      "height": 44,
+      "category": "npc"
+    },
+    "ow_crystal": {
+      "path": "./assets/ow_crystal.png",
+      "width": 36,
+      "height": 44,
+      "category": "npc"
+    },
+    "ow_chest": {
+      "path": "./assets/ow_chest.png",
+      "width": 32,
+      "height": 32,
+      "category": "prop"
+    },
+    "ow_pine": {
+      "path": "./assets/ow_pine.png",
+      "width": 48,
+      "height": 56,
+      "category": "prop"
+    },
+    "ow_crystal_pillar": {
+      "path": "./assets/ow_crystal_pillar.png",
+      "width": 36,
+      "height": 44,
+      "category": "prop"
+    },
+    "ow_portal": {
+      "path": "./assets/ow_portal.png",
+      "width": 32,
+      "height": 32,
+      "category": "prop"
+    },
+    "ow_flower_bush": {
+      "path": "./assets/ow_flower_bush.png",
+      "width": 32,
+      "height": 32,
+      "category": "prop"
+    },
+    "ow_signpost": {
+      "path": "./assets/ow_signpost.png",
+      "width": 32,
+      "height": 32,
+      "category": "prop"
+    },
+    "ow_bridge": {
+      "path": "./assets/ow_bridge.png",
+      "width": 32,
+      "height": 32,
+      "category": "prop"
+    },
+    "ow_table": {
+      "path": "./assets/ow_table.png",
+      "width": 32,
+      "height": 32,
+      "category": "prop"
+    },
+    "ow_fireplace": {
+      "path": "./assets/ow_fireplace.png",
+      "width": 36,
+      "height": 44,
+      "category": "prop"
+    },
+    "ow_woman": {
+      "path": "./assets/ow_woman.png",
+      "width": 36,
+      "height": 44,
+      "category": "npc"
+    },
+    "ow_elder": {
+      "path": "./assets/ow_elder.png",
+      "width": 36,
+      "height": 44,
+      "category": "npc"
+    },
+    "ow_farmer": {
+      "path": "./assets/ow_farmer.png",
+      "width": 36,
+      "height": 44,
+      "category": "npc"
+    },
+    "ow_kid": {
+      "path": "./assets/ow_kid.png",
+      "width": 36,
+      "height": 44,
+      "category": "npc"
+    },
+    "tile_roof_red": {
+      "path": "./assets/tile_roof_red.png",
+      "width": 32,
+      "height": 32,
+      "category": "tile"
+    },
+    "tile_roof_blue": {
+      "path": "./assets/tile_roof_blue.png",
+      "width": 32,
+      "height": 32,
+      "category": "tile"
+    },
+    "tile_bldg_wall": {
+      "path": "./assets/tile_bldg_wall.png",
+      "width": 32,
+      "height": 32,
+      "category": "tile"
+    },
+    "tile_door_arch": {
+      "path": "./assets/tile_door_arch.png",
+      "width": 32,
+      "height": 32,
+      "category": "tile"
+    },
+    "tile_sand": {
+      "path": "./assets/tile_sand.png",
+      "width": 32,
+      "height": 32,
+      "category": "tile"
+    },
+    "tile_snow": {
+      "path": "./assets/tile_snow.png",
+      "width": 32,
+      "height": 32,
+      "category": "tile"
+    },
+    "tile_mine_floor": {
+      "path": "./assets/tile_mine_floor.png",
+      "width": 32,
+      "height": 32,
+      "category": "tile"
+    },
+    "tile_wall_rock": {
+      "path": "./assets/tile_wall_rock.png",
+      "width": 32,
+      "height": 32,
+      "category": "tile"
+    },
+    "tile_castle_floor": {
+      "path": "./assets/tile_castle_floor.png",
+      "width": 32,
+      "height": 32,
+      "category": "tile"
+    },
+    "tile_void_floor": {
+      "path": "./assets/tile_void_floor.png",
+      "width": 32,
+      "height": 32,
+      "category": "tile"
+    },
+    "tile_temple_floor": {
+      "path": "./assets/tile_temple_floor.png",
+      "width": 32,
+      "height": 32,
+      "category": "tile"
+    },
+    "tile_lava": {
+      "path": "./assets/tile_lava.png",
+      "width": 32,
+      "height": 32,
+      "category": "tile"
+    },
+    "tile_wood": {
+      "path": "./assets/tile_wood.png",
+      "width": 32,
+      "height": 32,
+      "category": "tile"
+    },
+    "tile_carpet": {
+      "path": "./assets/tile_carpet.png",
+      "width": 32,
+      "height": 32,
+      "category": "tile"
+    },
+    "tile_wall_indoor": {
+      "path": "./assets/tile_wall_indoor.png",
+      "width": 32,
+      "height": 32,
+      "category": "tile"
+    },
+    "tile_stone_floor": {
+      "path": "./assets/tile_stone_floor.png",
+      "width": 32,
+      "height": 32,
+      "category": "tile"
+    },
+    "tile_grass": {
+      "path": "./assets/tile_grass.png",
+      "width": 32,
+      "height": 32,
+      "category": "tile"
+    },
+    "tile_dirt": {
+      "path": "./assets/tile_dirt.png",
+      "width": 32,
+      "height": 32,
+      "category": "tile"
+    },
+    "tile_water": {
+      "path": "./assets/tile_water.png",
+      "width": 32,
+      "height": 32,
+      "category": "tile"
+    },
+    "tile_forest_floor": {
+      "path": "./assets/tile_forest_floor.png",
+      "width": 32,
+      "height": 32,
+      "category": "tile"
+    },
+    "title": {
+      "path": "./assets/title.png",
+      "width": 640,
+      "height": 360,
+      "category": "title"
+    },
+    "walk_iris_down_r0": {
+      "path": "./assets/walk_iris_down_r0.png",
+      "width": 40,
+      "height": 46,
+      "category": "walk"
+    },
+    "walk_iris_down_r1": {
+      "path": "./assets/walk_iris_down_r1.png",
+      "width": 40,
+      "height": 46,
+      "category": "walk"
+    },
+    "walk_iris_down_r2": {
+      "path": "./assets/walk_iris_down_r2.png",
+      "width": 40,
+      "height": 46,
+      "category": "walk"
+    },
+    "walk_iris_down_r3": {
+      "path": "./assets/walk_iris_down_r3.png",
+      "width": 40,
+      "height": 46,
+      "category": "walk"
+    },
+    "walk_iris_down_r4": {
+      "path": "./assets/walk_iris_down_r4.png",
+      "width": 40,
+      "height": 46,
+      "category": "walk"
+    },
+    "walk_iris_down_r5": {
+      "path": "./assets/walk_iris_down_r5.png",
+      "width": 40,
+      "height": 46,
+      "category": "walk"
+    },
+    "walk_iris_down_r6": {
+      "path": "./assets/walk_iris_down_r6.png",
+      "width": 40,
+      "height": 46,
+      "category": "walk"
+    },
+    "walk_iris_down_r7": {
+      "path": "./assets/walk_iris_down_r7.png",
+      "width": 40,
+      "height": 46,
+      "category": "walk"
+    },
+    "walk_iris_right_r0": {
+      "path": "./assets/walk_iris_right_r0.png",
+      "width": 40,
+      "height": 46,
+      "category": "walk"
+    },
+    "walk_iris_left_r0": {
+      "path": "./assets/walk_iris_left_r0.png",
+      "width": 40,
+      "height": 46,
+      "category": "walk"
+    },
+    "walk_iris_right_r1": {
+      "path": "./assets/walk_iris_right_r1.png",
+      "width": 40,
+      "height": 46,
+      "category": "walk"
+    },
+    "walk_iris_left_r1": {
+      "path": "./assets/walk_iris_left_r1.png",
+      "width": 40,
+      "height": 46,
+      "category": "walk"
+    },
+    "walk_iris_right_r2": {
+      "path": "./assets/walk_iris_right_r2.png",
+      "width": 40,
+      "height": 46,
+      "category": "walk"
+    },
+    "walk_iris_left_r2": {
+      "path": "./assets/walk_iris_left_r2.png",
+      "width": 40,
+      "height": 46,
+      "category": "walk"
+    },
+    "walk_iris_right_r3": {
+      "path": "./assets/walk_iris_right_r3.png",
+      "width": 40,
+      "height": 46,
+      "category": "walk"
+    },
+    "walk_iris_left_r3": {
+      "path": "./assets/walk_iris_left_r3.png",
+      "width": 40,
+      "height": 46,
+      "category": "walk"
+    },
+    "walk_iris_right_r4": {
+      "path": "./assets/walk_iris_right_r4.png",
+      "width": 40,
+      "height": 46,
+      "category": "walk"
+    },
+    "walk_iris_left_r4": {
+      "path": "./assets/walk_iris_left_r4.png",
+      "width": 40,
+      "height": 46,
+      "category": "walk"
+    },
+    "walk_iris_right_r5": {
+      "path": "./assets/walk_iris_right_r5.png",
+      "width": 40,
+      "height": 46,
+      "category": "walk"
+    },
+    "walk_iris_left_r5": {
+      "path": "./assets/walk_iris_left_r5.png",
+      "width": 40,
+      "height": 46,
+      "category": "walk"
+    },
+    "walk_iris_right_r6": {
+      "path": "./assets/walk_iris_right_r6.png",
+      "width": 40,
+      "height": 46,
+      "category": "walk"
+    },
+    "walk_iris_left_r6": {
+      "path": "./assets/walk_iris_left_r6.png",
+      "width": 40,
+      "height": 46,
+      "category": "walk"
+    },
+    "walk_iris_right_r7": {
+      "path": "./assets/walk_iris_right_r7.png",
+      "width": 40,
+      "height": 46,
+      "category": "walk"
+    },
+    "walk_iris_left_r7": {
+      "path": "./assets/walk_iris_left_r7.png",
+      "width": 40,
+      "height": 46,
+      "category": "walk"
+    },
+    "walk_iris_up_r0": {
+      "path": "./assets/walk_iris_up_r0.png",
+      "width": 40,
+      "height": 46,
+      "category": "walk"
+    },
+    "walk_iris_up_r1": {
+      "path": "./assets/walk_iris_up_r1.png",
+      "width": 40,
+      "height": 46,
+      "category": "walk"
+    },
+    "walk_iris_up_r2": {
+      "path": "./assets/walk_iris_up_r2.png",
+      "width": 40,
+      "height": 46,
+      "category": "walk"
+    },
+    "walk_iris_up_r3": {
+      "path": "./assets/walk_iris_up_r3.png",
+      "width": 40,
+      "height": 46,
+      "category": "walk"
+    },
+    "walk_iris_up_r4": {
+      "path": "./assets/walk_iris_up_r4.png",
+      "width": 40,
+      "height": 46,
+      "category": "walk"
+    },
+    "walk_iris_up_r5": {
+      "path": "./assets/walk_iris_up_r5.png",
+      "width": 40,
+      "height": 46,
+      "category": "walk"
+    },
+    "walk_iris_up_r6": {
+      "path": "./assets/walk_iris_up_r6.png",
+      "width": 40,
+      "height": 46,
+      "category": "walk"
+    },
+    "walk_iris_up_r7": {
+      "path": "./assets/walk_iris_up_r7.png",
+      "width": 40,
+      "height": 46,
+      "category": "walk"
+    },
+    "walk_leo_down_r0": {
+      "path": "./assets/walk_leo_down_r0.png",
+      "width": 40,
+      "height": 46,
+      "category": "walk"
+    },
+    "walk_leo_down_r1": {
+      "path": "./assets/walk_leo_down_r1.png",
+      "width": 40,
+      "height": 46,
+      "category": "walk"
+    },
+    "walk_leo_down_r2": {
+      "path": "./assets/walk_leo_down_r2.png",
+      "width": 40,
+      "height": 46,
+      "category": "walk"
+    },
+    "walk_leo_down_r3": {
+      "path": "./assets/walk_leo_down_r3.png",
+      "width": 40,
+      "height": 46,
+      "category": "walk"
+    },
+    "walk_leo_down_r4": {
+      "path": "./assets/walk_leo_down_r4.png",
+      "width": 40,
+      "height": 46,
+      "category": "walk"
+    },
+    "walk_leo_down_r5": {
+      "path": "./assets/walk_leo_down_r5.png",
+      "width": 40,
+      "height": 46,
+      "category": "walk"
+    },
+    "walk_leo_down_r6": {
+      "path": "./assets/walk_leo_down_r6.png",
+      "width": 40,
+      "height": 46,
+      "category": "walk"
+    },
+    "walk_leo_down_r7": {
+      "path": "./assets/walk_leo_down_r7.png",
+      "width": 40,
+      "height": 46,
+      "category": "walk"
+    },
+    "walk_leo_right_r0": {
+      "path": "./assets/walk_leo_right_r0.png",
+      "width": 40,
+      "height": 46,
+      "category": "walk"
+    },
+    "walk_leo_left_r0": {
+      "path": "./assets/walk_leo_left_r0.png",
+      "width": 40,
+      "height": 46,
+      "category": "walk"
+    },
+    "walk_leo_right_r1": {
+      "path": "./assets/walk_leo_right_r1.png",
+      "width": 40,
+      "height": 46,
+      "category": "walk"
+    },
+    "walk_leo_left_r1": {
+      "path": "./assets/walk_leo_left_r1.png",
+      "width": 40,
+      "height": 46,
+      "category": "walk"
+    },
+    "walk_leo_right_r2": {
+      "path": "./assets/walk_leo_right_r2.png",
+      "width": 40,
+      "height": 46,
+      "category": "walk"
+    },
+    "walk_leo_left_r2": {
+      "path": "./assets/walk_leo_left_r2.png",
+      "width": 40,
+      "height": 46,
+      "category": "walk"
+    },
+    "walk_leo_right_r3": {
+      "path": "./assets/walk_leo_right_r3.png",
+      "width": 40,
+      "height": 46,
+      "category": "walk"
+    },
+    "walk_leo_left_r3": {
+      "path": "./assets/walk_leo_left_r3.png",
+      "width": 40,
+      "height": 46,
+      "category": "walk"
+    },
+    "walk_leo_right_r4": {
+      "path": "./assets/walk_leo_right_r4.png",
+      "width": 40,
+      "height": 46,
+      "category": "walk"
+    },
+    "walk_leo_left_r4": {
+      "path": "./assets/walk_leo_left_r4.png",
+      "width": 40,
+      "height": 46,
+      "category": "walk"
+    },
+    "walk_leo_right_r5": {
+      "path": "./assets/walk_leo_right_r5.png",
+      "width": 40,
+      "height": 46,
+      "category": "walk"
+    },
+    "walk_leo_left_r5": {
+      "path": "./assets/walk_leo_left_r5.png",
+      "width": 40,
+      "height": 46,
+      "category": "walk"
+    },
+    "walk_leo_right_r6": {
+      "path": "./assets/walk_leo_right_r6.png",
+      "width": 40,
+      "height": 46,
+      "category": "walk"
+    },
+    "walk_leo_left_r6": {
+      "path": "./assets/walk_leo_left_r6.png",
+      "width": 40,
+      "height": 46,
+      "category": "walk"
+    },
+    "walk_leo_right_r7": {
+      "path": "./assets/walk_leo_right_r7.png",
+      "width": 40,
+      "height": 46,
+      "category": "walk"
+    },
+    "walk_leo_left_r7": {
+      "path": "./assets/walk_leo_left_r7.png",
+      "width": 40,
+      "height": 46,
+      "category": "walk"
+    },
+    "walk_leo_up_r0": {
+      "path": "./assets/walk_leo_up_r0.png",
+      "width": 40,
+      "height": 46,
+      "category": "walk"
+    },
+    "walk_leo_up_r1": {
+      "path": "./assets/walk_leo_up_r1.png",
+      "width": 40,
+      "height": 46,
+      "category": "walk"
+    },
+    "walk_leo_up_r2": {
+      "path": "./assets/walk_leo_up_r2.png",
+      "width": 40,
+      "height": 46,
+      "category": "walk"
+    },
+    "walk_leo_up_r3": {
+      "path": "./assets/walk_leo_up_r3.png",
+      "width": 40,
+      "height": 46,
+      "category": "walk"
+    },
+    "walk_leo_up_r4": {
+      "path": "./assets/walk_leo_up_r4.png",
+      "width": 40,
+      "height": 46,
+      "category": "walk"
+    },
+    "walk_leo_up_r5": {
+      "path": "./assets/walk_leo_up_r5.png",
+      "width": 40,
+      "height": 46,
+      "category": "walk"
+    },
+    "walk_leo_up_r6": {
+      "path": "./assets/walk_leo_up_r6.png",
+      "width": 40,
+      "height": 46,
+      "category": "walk"
+    },
+    "walk_leo_up_r7": {
+      "path": "./assets/walk_leo_up_r7.png",
+      "width": 40,
+      "height": 46,
+      "category": "walk"
+    },
+    "walk_iris_right_f0": {
+      "path": "./assets/walk_iris_right_f0.png",
+      "width": 40,
+      "height": 46,
+      "category": "walk"
+    },
+    "walk_iris_left_f0": {
+      "path": "./assets/walk_iris_left_f0.png",
+      "width": 40,
+      "height": 46,
+      "category": "walk"
+    },
+    "walk_iris_right_f1": {
+      "path": "./assets/walk_iris_right_f1.png",
+      "width": 40,
+      "height": 46,
+      "category": "walk"
+    },
+    "walk_iris_left_f1": {
+      "path": "./assets/walk_iris_left_f1.png",
+      "width": 40,
+      "height": 46,
+      "category": "walk"
+    },
+    "walk_iris_right_f2": {
+      "path": "./assets/walk_iris_right_f2.png",
+      "width": 40,
+      "height": 46,
+      "category": "walk"
+    },
+    "walk_iris_left_f2": {
+      "path": "./assets/walk_iris_left_f2.png",
+      "width": 40,
+      "height": 46,
+      "category": "walk"
+    },
+    "walk_iris_right_f3": {
+      "path": "./assets/walk_iris_right_f3.png",
+      "width": 40,
+      "height": 46,
+      "category": "walk"
+    },
+    "walk_iris_left_f3": {
+      "path": "./assets/walk_iris_left_f3.png",
+      "width": 40,
+      "height": 46,
+      "category": "walk"
+    },
+    "walk_leo_right_f0": {
+      "path": "./assets/walk_leo_right_f0.png",
+      "width": 40,
+      "height": 46,
+      "category": "walk"
+    },
+    "walk_leo_left_f0": {
+      "path": "./assets/walk_leo_left_f0.png",
+      "width": 40,
+      "height": 46,
+      "category": "walk"
+    },
+    "walk_leo_right_f1": {
+      "path": "./assets/walk_leo_right_f1.png",
+      "width": 40,
+      "height": 46,
+      "category": "walk"
+    },
+    "walk_leo_left_f1": {
+      "path": "./assets/walk_leo_left_f1.png",
+      "width": 40,
+      "height": 46,
+      "category": "walk"
+    },
+    "walk_leo_right_f2": {
+      "path": "./assets/walk_leo_right_f2.png",
+      "width": 40,
+      "height": 46,
+      "category": "walk"
+    },
+    "walk_leo_left_f2": {
+      "path": "./assets/walk_leo_left_f2.png",
+      "width": 40,
+      "height": 46,
+      "category": "walk"
+    },
+    "walk_leo_right_f3": {
+      "path": "./assets/walk_leo_right_f3.png",
+      "width": 40,
+      "height": 46,
+      "category": "walk"
+    },
+    "walk_leo_left_f3": {
+      "path": "./assets/walk_leo_left_f3.png",
+      "width": 40,
+      "height": 46,
+      "category": "walk"
+    },
+    "walk_fia_down": {
+      "path": "./assets/walk_fia_down.png",
+      "width": 36,
+      "height": 44,
+      "category": "walk"
+    },
+    "walk_fia_up": {
+      "path": "./assets/walk_fia_up.png",
+      "width": 36,
+      "height": 44,
+      "category": "walk"
+    },
+    "walk_fia_left": {
+      "path": "./assets/walk_fia_left.png",
+      "width": 36,
+      "height": 44,
+      "category": "walk"
+    },
+    "walk_fia_right": {
+      "path": "./assets/walk_fia_right.png",
+      "width": 36,
+      "height": 44,
+      "category": "walk"
+    },
+    "walk_garon_down": {
+      "path": "./assets/walk_garon_down.png",
+      "width": 36,
+      "height": 44,
+      "category": "walk"
+    },
+    "walk_garon_up": {
+      "path": "./assets/walk_garon_up.png",
+      "width": 36,
+      "height": 44,
+      "category": "walk"
+    },
+    "walk_garon_left": {
+      "path": "./assets/walk_garon_left.png",
+      "width": 36,
+      "height": 44,
+      "category": "walk"
+    },
+    "walk_garon_right": {
+      "path": "./assets/walk_garon_right.png",
+      "width": 36,
+      "height": 44,
+      "category": "walk"
+    },
+    "walk_iris_down": {
+      "path": "./assets/walk_iris_down.png",
+      "width": 36,
+      "height": 44,
+      "category": "walk"
+    },
+    "walk_iris_up": {
+      "path": "./assets/walk_iris_up.png",
+      "width": 36,
+      "height": 44,
+      "category": "walk"
+    },
+    "walk_iris_left": {
+      "path": "./assets/walk_iris_left.png",
+      "width": 36,
+      "height": 44,
+      "category": "walk"
+    },
+    "walk_iris_right": {
+      "path": "./assets/walk_iris_right.png",
+      "width": 36,
+      "height": 44,
+      "category": "walk"
+    },
+    "walk_leo_down": {
+      "path": "./assets/walk_leo_down.png",
+      "width": 36,
+      "height": 44,
+      "category": "walk"
+    },
+    "walk_leo_up": {
+      "path": "./assets/walk_leo_up.png",
+      "width": 36,
+      "height": 44,
+      "category": "walk"
+    },
+    "walk_leo_left": {
+      "path": "./assets/walk_leo_left.png",
+      "width": 36,
+      "height": 44,
+      "category": "walk"
+    },
+    "walk_leo_right": {
+      "path": "./assets/walk_leo_right.png",
+      "width": 36,
+      "height": 44,
+      "category": "walk"
+    },
+    "walk_mira_down": {
+      "path": "./assets/walk_mira_down.png",
+      "width": 36,
+      "height": 44,
+      "category": "walk"
+    },
+    "walk_mira_up": {
+      "path": "./assets/walk_mira_up.png",
+      "width": 36,
+      "height": 44,
+      "category": "walk"
+    },
+    "walk_mira_left": {
+      "path": "./assets/walk_mira_left.png",
+      "width": 36,
+      "height": 44,
+      "category": "walk"
+    },
+    "walk_mira_right": {
+      "path": "./assets/walk_mira_right.png",
+      "width": 36,
+      "height": 44,
+      "category": "walk"
+    },
+    "walk_rok_down": {
+      "path": "./assets/walk_rok_down.png",
+      "width": 36,
+      "height": 44,
+      "category": "walk"
+    },
+    "walk_rok_up": {
+      "path": "./assets/walk_rok_up.png",
+      "width": 36,
+      "height": 44,
+      "category": "walk"
+    },
+    "walk_rok_left": {
+      "path": "./assets/walk_rok_left.png",
+      "width": 36,
+      "height": 44,
+      "category": "walk"
+    },
+    "walk_rok_right": {
+      "path": "./assets/walk_rok_right.png",
+      "width": 36,
+      "height": 44,
+      "category": "walk"
+    },
+    "walk_sain_down": {
+      "path": "./assets/walk_sain_down.png",
+      "width": 36,
+      "height": 44,
+      "category": "walk"
+    },
+    "walk_sain_up": {
+      "path": "./assets/walk_sain_up.png",
+      "width": 36,
+      "height": 44,
+      "category": "walk"
+    },
+    "walk_sain_left": {
+      "path": "./assets/walk_sain_left.png",
+      "width": 36,
+      "height": 44,
+      "category": "walk"
+    },
+    "walk_sain_right": {
+      "path": "./assets/walk_sain_right.png",
+      "width": 36,
+      "height": 44,
+      "category": "walk"
+    },
+    "walk_seraphina_down": {
+      "path": "./assets/walk_seraphina_down.png",
+      "width": 36,
+      "height": 44,
+      "category": "walk"
+    },
+    "walk_seraphina_up": {
+      "path": "./assets/walk_seraphina_up.png",
+      "width": 36,
+      "height": 44,
+      "category": "walk"
+    },
+    "walk_seraphina_left": {
+      "path": "./assets/walk_seraphina_left.png",
+      "width": 36,
+      "height": 44,
+      "category": "walk"
+    },
+    "walk_seraphina_right": {
+      "path": "./assets/walk_seraphina_right.png",
+      "width": 36,
+      "height": 44,
+      "category": "walk"
+    }
+  }
+}

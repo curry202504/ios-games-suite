@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <link rel="icon" href="data:," />
+  <title>滋啦夜市食神 - 回转铁板烧·风味连环暴击</title>
+  <style>
+    :root {
+      --sat: env(safe-area-inset-top, 0px);
+      --sab: env(safe-area-inset-bottom, 0px);
+      --sal: env(safe-area-inset-left, 0px);
+      --sar: env(safe-area-inset-right, 0px);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; user-select: none; -webkit-user-select: none; touch-action: none; }
+    html, body {
+      width: 100%; height: 100%; overflow: hidden;
+      background: radial-gradient(circle at center, #26160e 0%, #0d0705 100%);
+      display: flex; align-items: center; justify-content: center;
+      font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    }
+    #stage-wrap {
+      position: relative;
+      width: min(100vw, 52vh);
+      height: 100vh;
+      max-width: 100vw;
+      display: flex; align-items: center; justify-content: center;
+      box-shadow: 0 0 60px rgba(0, 0, 0, 0.88), 0 0 0 2px rgba(200, 150, 62, 0.35);
+      background: #140c08;
+    }
+    @media (max-aspect-ratio: 3/4) {
+      #stage-wrap { width: 100vw; height: 100vh; box-shadow: none; }
+    }
+    canvas { display: block; width: 100%; height: 100%; }
+  </style>
+</head>
+<body>
+  <div id="stage-wrap">
+    <canvas id="game-canvas"></canvas>
+  </div>
+  
+  <script src="game.bundle.js"></script>
+</body>
+</html>

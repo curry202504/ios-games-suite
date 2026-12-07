@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <title>星辉誓约 · Oath of Starlight</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%230d1021'/%3E%3Cpath d='M8 1l2 5 5 2-5 2-2 5-2-5-5-2 5-2z' fill='%23ffe066'/%3E%3C/svg%3E" />
+  <style>
+    @font-face {
+      font-family: 'FusionPixel';
+      src: url('./fonts/fusion-pixel-12px-proportional-zh_hans.woff2') format('woff2');
+      font-weight: normal;
+      font-style: normal;
+      font-display: swap;
+    }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      user-select: none;
+      -webkit-user-select: none;
+    }
+    html, body {
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background: #070812;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'FusionPixel', 'Zpix', 'SimSun', 'Microsoft YaHei', monospace;
+    }
+    #game-wrap {
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100vw;
+      height: 100vh;
+      padding: env(safe-area-inset-top, 0px) env(safe-area-inset-right, 0px) env(safe-area-inset-bottom, 0px) env(safe-area-inset-left, 0px);
+      background: radial-gradient(circle at 50% 45%, #12172f 0%, #070812 75%);
+      touch-action: none;
+    }
+    #game-canvas {
+      display: block;
+      image-rendering: pixelated;
+      image-rendering: crisp-edges;
+      box-shadow: 0 0 0 2px #263056, 0 20px 60px rgba(0, 0, 0, 0.85);
+      background: #0a0c18;
+      cursor: pointer;
+      touch-action: none;
+    }
+    #file-import {
+      display: none;
+    }
+    .os-touch {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      display: none;
+      z-index: 25;
+    }
+    .os-touch.on {
+      display: block;
+    }
+    .os-dpad {
+      position: absolute;
+      left: calc(14px + env(safe-area-inset-left, 0px));
+      bottom: calc(16px + env(safe-area-inset-bottom, 0px));
+      width: 136px;
+      height: 136px;
+      pointer-events: none;
+    }
+    .os-btn {
+      position: absolute;
+      pointer-events: auto;
+      touch-action: none;
+      border: 1.5px solid rgba(230, 197, 114, 0.65);
+      background: rgba(12, 19, 43, 0.72);
+      color: #f4f7ff;
+      font-family: 'FusionPixel', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+      font-weight: 700;
+      display: grid;
+      place-items: center;
+      padding: 0;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.55);
+    }
+    .os-btn.active {
+      background: rgba(230, 197, 114, 0.35);
+      border-color: #ffe875;
+      color: #ffe875;
+      transform: scale(0.93);
+    }
+    .os-dir {
+      width: 44px;
+      height: 44px;
+      border-radius: 10px;
+      font-size: 14px;
+    }
+    .os-up { left: 46px; top: 0; }
+    .os-down { left: 46px; bottom: 0; }
+    .os-left { left: 0; top: 46px; }
+    .os-right { right: 0; top: 46px; }
+    .os-ab {
+      position: absolute;
+      right: calc(16px + env(safe-area-inset-right, 0px));
+      bottom: calc(18px + env(safe-area-inset-bottom, 0px));
+      width: 144px;
+      height: 118px;
+      pointer-events: none;
+    }
+    .os-a {
+      width: 62px;
+      height: 62px;
+      border-radius: 50%;
+      right: 0;
+      bottom: 8px;
+      font-size: 18px;
+      border-color: #ffe066;
+      color: #ffe875;
+    }
+    .os-b {
+      width: 54px;
+      height: 54px;
+      border-radius: 50%;
+      left: 0;
+      bottom: 0;
+      font-size: 16px;
+      border-color: #8fb4ff;
+      color: #d6e4ff;
+    }
+    .os-menu {
+      position: absolute;
+      right: calc(16px + env(safe-area-inset-right, 0px));
+      top: calc(12px + env(safe-area-inset-top, 0px));
+      width: 54px;
+      height: 34px;
+      border-radius: 8px;
+      font-size: 12px;
+    }
+    .os-run {
+      width: 46px;
+      height: 32px;
+      border-radius: 8px;
+      right: 8px;
+      top: 0;
+      font-size: 11px;
+    }
+  </style>
+  <script type="module" crossorigin src="./assets/index-CtNAByX4.js"></script>
+</head>
+<body>
+  <div id="game-wrap">
+    <canvas id="game-canvas" width="640" height="360"></canvas>
+    <input id="file-import" type="file" accept=".json" />
+  </div>
+</body>
+</html>

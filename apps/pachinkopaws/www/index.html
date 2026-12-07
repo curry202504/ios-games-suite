@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <link rel="icon" href="data:," />
+  <title>喵星弹珠奇遇 | Pachinko Paws</title>
+  <style>
+    :root {
+      --sat: env(safe-area-inset-top, 0px);
+      --sab: env(safe-area-inset-bottom, 0px);
+      --sal: env(safe-area-inset-left, 0px);
+      --sar: env(safe-area-inset-right, 0px);
+    }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      user-select: none;
+      -webkit-user-select: none;
+    }
+    html, body {
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background: #141322;
+      font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", sans-serif;
+      color: #2A1F2D;
+    }
+    #app {
+      width: 100vw;
+      height: 100vh;
+      height: 100dvh;
+      position: relative;
+      overflow: hidden;
+      touch-action: none;
+      background: radial-gradient(circle at 50% 45%, #24213e 0%, #12101d 100%);
+    }
+    #stage-wrap {
+      position: absolute;
+      left: 50%;
+      top: 50%;
+      width: 1920px;
+      height: 1080px;
+      flex-shrink: 0;
+      transform-origin: center center;
+      touch-action: none;
+      box-shadow: 0 22px 68px rgba(0, 0, 0, 0.65), 0 0 0 2px rgba(255, 240, 215, 0.14);
+      border-radius: 14px;
+      overflow: hidden;
+      background: #FFF8EB;
+    }
+    #game-canvas {
+      display: block;
+      width: 1920px;
+      height: 1080px;
+      touch-action: none;
+      image-rendering: pixelated;
+    }
+    #ui-layer {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      z-index: 10;
+    }
+    .serif-title {
+      font-family: "Source Han Serif SC", "Noto Serif SC", "Songti SC", "SimSun", serif;
+      font-weight: 900;
+      letter-spacing: 0.03em;
+    }
+  </style>
+  <script type="module" crossorigin src="./assets/index-CuyxlYir.js"></script>
+</head>
+<body>
+  <div id="app">
+    <div id="stage-wrap">
+      <canvas id="game-canvas" width="1920" height="1080"></canvas>
+      <div id="ui-layer"></div>
+    </div>
+  </div>
+</body>
+</html>

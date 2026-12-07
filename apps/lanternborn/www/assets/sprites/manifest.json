@@ -1,0 +1,554 @@
+{
+  "sheets": {
+    "hero_sheet": {
+      "file": "/assets/sprites/hero_sheet.png",
+      "width": 1536,
+      "height": 1280,
+      "cellWidth": 256,
+      "cellHeight": 256,
+      "worldHeight": 2.1,
+      "anchorX": 0.5,
+      "anchorY": 0.08,
+      "animations": {
+        "idle": {
+          "frames": [
+            0,
+            1
+          ],
+          "fps": 4,
+          "loop": true
+        },
+        "turn": {
+          "frames": [
+            2
+          ],
+          "fps": 12,
+          "loop": false
+        },
+        "hardLand": {
+          "frames": [
+            3
+          ],
+          "fps": 10,
+          "loop": false
+        },
+        "run": {
+          "frames": [
+            4,
+            5,
+            6,
+            7
+          ],
+          "fps": 12,
+          "loop": true
+        },
+        "jump": {
+          "frames": [
+            8
+          ],
+          "fps": 10,
+          "loop": false
+        },
+        "fall": {
+          "frames": [
+            9
+          ],
+          "fps": 10,
+          "loop": true
+        },
+        "wallSlide": {
+          "frames": [
+            10
+          ],
+          "fps": 8,
+          "loop": true
+        },
+        "wallSlash": {
+          "frames": [
+            11
+          ],
+          "fps": 16,
+          "loop": false
+        },
+        "dash": {
+          "frames": [
+            12,
+            13
+          ],
+          "fps": 14,
+          "loop": true
+        },
+        "focus": {
+          "frames": [
+            14,
+            15
+          ],
+          "fps": 8,
+          "loop": true
+        },
+        "slash": {
+          "frames": [
+            16,
+            17
+          ],
+          "fps": 16,
+          "loop": false
+        },
+        "altSlash": {
+          "frames": [
+            18,
+            19
+          ],
+          "fps": 16,
+          "loop": false
+        },
+        "upSlash": {
+          "frames": [
+            20,
+            21
+          ],
+          "fps": 16,
+          "loop": false
+        },
+        "downSlash": {
+          "frames": [
+            22,
+            23
+          ],
+          "fps": 16,
+          "loop": false
+        },
+        "cast": {
+          "frames": [
+            24,
+            25
+          ],
+          "fps": 12,
+          "loop": false
+        },
+        "hurt": {
+          "frames": [
+            26
+          ],
+          "fps": 10,
+          "loop": false
+        },
+        "dead": {
+          "frames": [
+            27
+          ],
+          "fps": 6,
+          "loop": false
+        }
+      }
+    },
+    "crawler_sheet": {
+      "file": "/assets/sprites/crawler_sheet.png",
+      "width": 768,
+      "height": 768,
+      "cellWidth": 256,
+      "cellHeight": 256,
+      "worldHeight": 1.15,
+      "anchorX": 0.5,
+      "anchorY": 0.05,
+      "animations": {
+        "walk": {
+          "frames": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "fps": 8,
+          "loop": true
+        },
+        "lunge": {
+          "frames": [
+            4,
+            5
+          ],
+          "fps": 10,
+          "loop": false
+        },
+        "hurt": {
+          "frames": [
+            6
+          ],
+          "fps": 10,
+          "loop": false
+        },
+        "dead": {
+          "frames": [
+            7
+          ],
+          "fps": 6,
+          "loop": false
+        }
+      }
+    },
+    "wraith_sheet": {
+      "file": "/assets/sprites/wraith_sheet.png",
+      "width": 768,
+      "height": 768,
+      "cellWidth": 256,
+      "cellHeight": 256,
+      "worldHeight": 1.65,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "animations": {
+        "hover": {
+          "frames": [
+            0,
+            1,
+            2
+          ],
+          "fps": 6,
+          "loop": true
+        },
+        "windup": {
+          "frames": [
+            3
+          ],
+          "fps": 10,
+          "loop": false
+        },
+        "dive": {
+          "frames": [
+            4,
+            5
+          ],
+          "fps": 12,
+          "loop": true
+        },
+        "hurt": {
+          "frames": [
+            6
+          ],
+          "fps": 10,
+          "loop": false
+        },
+        "dead": {
+          "frames": [
+            7
+          ],
+          "fps": 6,
+          "loop": false
+        }
+      }
+    },
+    "boss_vesper_sheet": {
+      "file": "/assets/sprites/boss_vesper_sheet.png",
+      "width": 1536,
+      "height": 1536,
+      "cellWidth": 384,
+      "cellHeight": 384,
+      "worldHeight": 3.6,
+      "anchorX": 0.5,
+      "anchorY": 0.05,
+      "animations": {
+        "idle": {
+          "frames": [
+            0,
+            1
+          ],
+          "fps": 4,
+          "loop": true
+        },
+        "censer_dash_windup": {
+          "frames": [
+            2
+          ],
+          "fps": 8,
+          "loop": false
+        },
+        "censer_dash": {
+          "frames": [
+            4,
+            5
+          ],
+          "fps": 12,
+          "loop": true
+        },
+        "leap_slam_up": {
+          "frames": [
+            6
+          ],
+          "fps": 10,
+          "loop": false
+        },
+        "leap_slam_down": {
+          "frames": [
+            7,
+            8
+          ],
+          "fps": 12,
+          "loop": false
+        },
+        "bell_toll": {
+          "frames": [
+            9,
+            10
+          ],
+          "fps": 8,
+          "loop": false
+        },
+        "pillar_cast": {
+          "frames": [
+            11,
+            12
+          ],
+          "fps": 8,
+          "loop": false
+        },
+        "stagger": {
+          "frames": [
+            3
+          ],
+          "fps": 6,
+          "loop": true
+        },
+        "dead": {
+          "frames": [
+            13
+          ],
+          "fps": 4,
+          "loop": false
+        }
+      }
+    },
+    "vfx_props_sheet": {
+      "file": "/assets/sprites/vfx_props_sheet.png",
+      "width": 1280,
+      "height": 1280,
+      "cellWidth": 256,
+      "cellHeight": 256,
+      "worldHeight": 2.6,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "animations": {
+        "slash_arc_horiz": {
+          "frames": [
+            0,
+            1,
+            2
+          ],
+          "fps": 18,
+          "loop": false,
+          "worldHeight": 2.65
+        },
+        "slash_arc_up": {
+          "frames": [
+            3,
+            4,
+            5
+          ],
+          "fps": 18,
+          "loop": false,
+          "worldHeight": 3.3
+        },
+        "slash_arc_down": {
+          "frames": [
+            6,
+            7,
+            8
+          ],
+          "fps": 18,
+          "loop": false,
+          "worldHeight": 2.92
+        },
+        "cinder_bolt": {
+          "frames": [
+            9,
+            10
+          ],
+          "fps": 10,
+          "loop": true,
+          "worldHeight": 1.1
+        },
+        "heal_aura": {
+          "frames": [
+            11,
+            12
+          ],
+          "fps": 8,
+          "loop": true,
+          "worldHeight": 2.8
+        },
+        "shrine_idle": {
+          "frames": [
+            13
+          ],
+          "fps": 1,
+          "loop": true,
+          "worldHeight": 2.6
+        },
+        "shrine_lit": {
+          "frames": [
+            14,
+            15
+          ],
+          "fps": 8,
+          "loop": true,
+          "worldHeight": 2.6
+        },
+        "grass_tuft": {
+          "frames": [
+            16,
+            17
+          ],
+          "fps": 4,
+          "loop": true,
+          "worldHeight": 1.1
+        },
+        "ember_spike": {
+          "frames": [
+            18
+          ],
+          "fps": 1,
+          "loop": true,
+          "worldHeight": 0.95
+        },
+        "cindershard": {
+          "frames": [
+            19
+          ],
+          "fps": 1,
+          "loop": true,
+          "worldHeight": 0.55
+        },
+        "bell_projectile": {
+          "frames": [
+            20,
+            21
+          ],
+          "fps": 10,
+          "loop": true,
+          "worldHeight": 1.0
+        },
+        "lantern_pillar": {
+          "frames": [
+            22,
+            23
+          ],
+          "fps": 5,
+          "loop": true,
+          "worldHeight": 6.5
+        }
+      }
+    },
+    "env_tileset": {
+      "file": "/assets/sprites/env_tileset.png",
+      "width": 768,
+      "height": 512,
+      "cellWidth": 256,
+      "cellHeight": 256,
+      "worldHeight": 1.0,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "animations": {
+        "stone_floor": {
+          "frames": [
+            0
+          ],
+          "fps": 1,
+          "loop": true,
+          "worldHeight": 1.0
+        },
+        "stone_wall": {
+          "frames": [
+            1
+          ],
+          "fps": 1,
+          "loop": true,
+          "worldHeight": 1.0
+        },
+        "stone_ledge": {
+          "frames": [
+            2
+          ],
+          "fps": 1,
+          "loop": true,
+          "worldHeight": 1.0
+        },
+        "arch_pillar": {
+          "frames": [
+            3
+          ],
+          "fps": 1,
+          "loop": true,
+          "worldHeight": 6.0
+        },
+        "boss_gate": {
+          "frames": [
+            4
+          ],
+          "fps": 1,
+          "loop": true,
+          "worldHeight": 4.5
+        },
+        "fg_pillar_silhouette": {
+          "frames": [
+            5
+          ],
+          "fps": 1,
+          "loop": true,
+          "worldHeight": 9.0
+        }
+      }
+    },
+    "ui_hud_sheet": {
+      "file": "/assets/sprites/ui_hud_sheet.png",
+      "width": 1152,
+      "height": 512,
+      "cellWidth": 384,
+      "cellHeight": 256,
+      "worldHeight": 1.0,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "animations": {
+        "title_crest": {
+          "frames": [
+            0
+          ],
+          "fps": 1,
+          "loop": true
+        },
+        "vessel_lit": {
+          "frames": [
+            1
+          ],
+          "fps": 1,
+          "loop": true
+        },
+        "vessel_empty": {
+          "frames": [
+            2
+          ],
+          "fps": 1,
+          "loop": true
+        },
+        "ember_flask_frame": {
+          "frames": [
+            3
+          ],
+          "fps": 1,
+          "loop": true
+        },
+        "boss_hp_frame": {
+          "frames": [
+            4
+          ],
+          "fps": 1,
+          "loop": true
+        },
+        "shard_icon": {
+          "frames": [
+            5
+          ],
+          "fps": 1,
+          "loop": true
+        }
+      }
+    }
+  }
+}

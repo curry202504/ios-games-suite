@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <link rel="icon" href="data:," />
+  <title>云巅垂筑：向下再建五百层</title>
+  <script type="module" crossorigin src="./assets/index-B3nVHt2q.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-DtUVOuuo.css">
+</head>
+<body>
+  <div id="app-shell">
+    <div id="game-frame">
+      <!-- 60 FPS 全屏活体微缩世界主画布 -->
+      <canvas id="game-canvas"></canvas>
+
+      <!-- 开屏标题大海报（动态微浮 + 适龄与健康游戏忠告） -->
+      <div id="splash-screen">
+        <img id="splash-bg-img" class="splash-bg" src="./assets/cover_keyart-CA22l_Wy.webp" alt="云巅垂筑" />
+        <div class="splash-veil"></div>
+        <div class="age-badge" title="适龄提示：适合 12 周岁及以上用户">
+          <span>12+</span><small>适龄</small>
+        </div>
+
+        <div class="splash-header">
+          <div class="splash-kicker">苍穹悬锚港 · 微缩建造奇观</div>
+          <h1 class="splash-title">云巅垂筑</h1>
+          <div class="splash-slogan">⚓ 天际已满 · 向下再建五百层</div>
+        </div>
+
+        <div class="splash-footer">
+          <div class="splash-load-bar" id="splash-load-bar">
+            <div class="splash-load-fill" id="splash-load-fill"></div>
+          </div>
+          <button class="splash-start-btn" id="splash-start-btn" disabled>正在搬运微缩模型…</button>
+          <div class="health-notice">
+            抵制不良游戏，拒绝盗版游戏。注意自我保护，谨防受骗上当。适度游戏益脑，沉迷游戏伤身。合理安排时间，享受健康生活。
+          </div>
+        </div>
+      </div>
+
+      <!-- 游戏内克制工艺 HUD 层 -->
+      <div id="hud-layer">
+        <!-- 顶栏 -->
+        <div class="hud-top hud-hideable">
+          <div class="hud-row-main">
+            <div class="hud-card" id="hud-depth-card" style="cursor:pointer" title="查看五百层生态进度">
+              <div class="depth-top">
+                <span class="depth-num" id="hud-floor-num">B0</span>
+                <span class="depth-target">/ 500层</span>
+              </div>
+              <div class="depth-mini-bar"><div class="depth-mini-fill" id="hud-depth-fill"></div></div>
+              <div class="zone-tag" id="hud-zone-name">晴空云巅 · ×1.0</div>
+            </div>
+
+            <div class="hud-card">
+              <div class="crystal-row">
+                <span class="crystal-val" id="hud-crystals">💎 80</span>
+                <span class="crystal-rate" id="hud-rate">+3.5/s</span>
+              </div>
+              <button class="ad-double-pill" id="btn-ad-double">✦ 星辉双倍 ×2.5</button>
+            </div>
+
+            <div class="hud-top-btns">
+              <button class="icon-mini-btn" id="btn-audio-toggle" title="开关音乐音效">🔊</button>
+              <button class="icon-mini-btn" id="btn-settings" title="设置与五界巡游">⚙️</button>
+            </div>
+          </div>
+
+          <div class="hud-sub-bar">
+            <div class="stab-pill">
+              <span>稳态</span>
+              <div class="stab-bar-wrap"><div class="stab-bar-fill" id="hud-stab-fill" style="width:100%"></div></div>
+              <span id="hud-stab-text">100%</span>
+              <button class="repair-chip hidden" id="btn-manual-repair" title="消耗云晶手动精钢加固">🔧 修</button>
+              <button class="rescue-chip hidden" id="btn-quick-rescue">✦ 满修</button>
+            </div>
+            <div class="sub-right-pills">
+              <div class="wind-pill hidden" id="hud-wind-pill">💨 阵风</div>
+              <div class="combo-pill hidden" id="hud-combo-pill">🔥 3连</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 右侧悬浮视角与狂热工具条 -->
+        <div class="side-rail hud-hideable">
+          <button class="rail-fever" id="btn-ad-fever" title="星辉赐福触发 20s 神工狂热 + 免费连建 5 层">
+            <span class="ico">🔥</span>
+            <span id="fever-btn-label">狂热<br/>免费</span>
+          </button>
+          <button class="rail-btn active" id="btn-cam-follow" title="锁定跟随底端施工层">锁定<br/>施工</button>
+          <button class="rail-btn" id="btn-cam-top" title="回到苍穹云锚母岛">顶部<br/>母岛</button>
+          <button class="rail-btn" id="btn-cam-zoom" title="切换微缩模型缩放视野">1.0x<br/>视野</button>
+          <button class="rail-btn" id="btn-photo-mode" title="隐藏UI纯享微缩建筑拍照">📷<br/>巡览</button>
+        </div>
+
+        <!-- 拍照巡览退出栏 -->
+        <div id="photo-exit-bar" class="hidden">
+          <button class="btn-secondary" id="btn-photo-save">保存微缩合影 PNG</button>
+          <button class="btn-primary" id="btn-photo-exit">返回建造界面</button>
+        </div>
+
+        <!-- 底栏拇指建造指挥台 -->
+        <div class="hud-bottom hud-hideable">
+          <!-- 三选一建筑模型蓝图槽 -->
+          <div class="draft-strip">
+            <div class="draft-card selected" data-slot="0"></div>
+            <div class="draft-card" data-slot="1"></div>
+            <div class="draft-card" data-slot="2"></div>
+            <button class="reroll-ad-btn" id="btn-ad-reroll" title="星辉重抽必出珍奇/传说奇观">
+              <span style="font-size:15px">🎲</span>
+              <span>✦ 奇迹<br/>重抽</span>
+            </button>
+          </div>
+
+          <!-- 核心释放落锚大按钮 -->
+          <div class="drop-action-row">
+            <button class="drop-main-btn" id="btn-drop-anchor">
+              <span class="drop-btn-title" id="drop-btn-title">⚓ 释放落锚 · 向下建第 1 层</span>
+              <span class="drop-btn-cost" id="drop-btn-cost">免费开建</span>
+            </button>
+          </div>
+
+          <!-- 底部四大系统导航 -->
+          <div class="nav-bar">
+            <button class="nav-btn" id="nav-upgrades"><span>🔧</span>鲁班工坊</button>
+            <button class="nav-btn" id="nav-codex"><span>🏛️</span>奇观图鉴</button>
+            <button class="nav-btn" id="nav-milestones"><span>☁️</span>五百征程</button>
+            <button class="nav-btn" id="nav-honor">
+              <span>🏆</span>荣耀殿堂
+              <span class="nav-badge hidden" id="nav-honor-badge">0</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 轻提示播报栈 -->
+      <div id="toast-stack"></div>
+
+      <!-- 全功能云笺弹窗根节点 -->
+      <div id="modal-root" class="hidden"></div>
+    </div>
+  </div>
+
+</body>
+</html>

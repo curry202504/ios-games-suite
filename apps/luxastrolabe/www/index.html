@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <title>琉璃星盘 · 折光秘典 — LUX ASTROLABE</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23081228' stroke='%23e7b855' stroke-width='4'/%3E%3Ccircle cx='32' cy='32' r='14' fill='none' stroke='%236ceeff' stroke-width='2.5'/%3E%3Cpolygon points='32,8 37,27 56,32 37,37 32,56 27,37 8,32 27,27' fill='%23ffe08a'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <div id="app-shell">
+    <!-- ==================== TITLE SCREEN ==================== -->
+    <section id="screen-title" class="screen screen-title">
+      <div class="title-art-backdrop"></div>
+      <div class="title-vignette"></div>
+      <div id="title-motes" class="title-motes" aria-hidden="true"></div>
+
+      <header class="title-header">
+        <p class="title-eyebrow">SONG CLOISONNÉ · OPTICAL ALCHEMY</p>
+        <h1 class="title-logo">琉璃星盘</h1>
+        <p class="title-subtitle">折 光 秘 典</p>
+      </header>
+
+      <div class="title-spacer"></div>
+
+      <footer class="title-actions">
+        <p class="title-tagline">布镜折光 · 驻波倍增 · 引力弯星 · 破蚀加冕</p>
+        <button id="btn-start-new" type="button" class="btn-imperial">
+          <span>开启星盘试炼</span>
+          <small>10 重星阵 · 4 大蚀日 Boss · 无尽星穹</small>
+        </button>
+        <button id="btn-resume-run" type="button" class="btn-brass hidden">
+          续接星盘
+        </button>
+        <button id="btn-title-codex" type="button" class="btn-ghost">
+          ✦ 观览琉璃秘典图鉴
+        </button>
+      </footer>
+    </section>
+
+    <!-- ==================== PLAY SCREEN ==================== -->
+    <section id="screen-play" class="screen screen-play hidden">
+      <!-- Top HUD -->
+      <header class="hud-top">
+        <div class="hud-row-main">
+          <div class="hud-stage-block">
+            <div class="hud-stage-meta">
+              <span id="hud-stage-num" class="hud-stage-num">星盘试炼 · STAGE 1</span>
+              <span id="hud-autorot-badge" class="autorot-badge hidden" title="每轮发射后中环星盘自动顺时针旋进 30°">↻ 动环</span>
+            </div>
+            <h2 id="hud-stage-name" class="hud-stage-name">初启 · 晨星之镜</h2>
+          </div>
+          <div class="hud-tools">
+            <div class="dust-pill" title="星尘 (用于星市重铸与加购秘宝)">
+              <span class="dust-icon">✦</span>
+              <span id="hud-stardust">50</span>
+            </div>
+            <button id="btn-speed" type="button" class="icon-btn" title="切换光束演绎倍速">1×</button>
+            <button id="btn-mute" type="button" class="icon-btn" title="开关音乐与音效" aria-label="静音" aria-pressed="false">
+              <svg class="icon-svg icon-sound-on" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M11 5L6 9H3v6h3l5 4V5z" />
+                <path d="M15.5 8.5a5 5 0 0 1 0 7" />
+                <path d="M18.5 5.5a9 9 0 0 1 0 13" />
+              </svg>
+              <svg class="icon-svg icon-sound-off hidden" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M11 5L6 9H3v6h3l5 4V5z" />
+                <line x1="22" y1="9" x2="16" y2="15" />
+                <line x1="16" y1="9" x2="22" y2="15" />
+              </svg>
+            </button>
+            <button id="btn-codex" type="button" class="icon-btn" title="秘典图鉴">典</button>
+            <button id="btn-home" type="button" class="icon-btn" title="返回封面">⌂</button>
+          </div>
+        </div>
+
+        <!-- Vessel Luminance Progress Gauge -->
+        <div class="quota-panel">
+          <div class="quota-meta">
+            <span class="quota-label">星辉圣杯充能</span>
+            <span id="hud-score-text" class="quota-val">0 / 950</span>
+          </div>
+          <div class="quota-track">
+            <div id="hud-quota-estimate" class="quota-estimate" style="width: 0%"></div>
+            <div id="hud-quota-fill" class="quota-fill" style="width: 0%"></div>
+          </div>
+          <div class="quota-subrow">
+            <span id="hud-preview-badge" class="preview-badge">瞄准圣杯或放置折光秘宝以汇聚星辉</span>
+            <div id="hud-shots-pips" class="shots-pips" aria-label="剩余日轮脉冲次数"></div>
+          </div>
+        </div>
+
+        <!-- Active Celestial Laws strip -->
+        <div id="hud-laws-bar" class="laws-bar"></div>
+      </header>
+
+      <!-- Central Astrolabe Canvas Stage -->
+      <main class="stage-viewport">
+        <canvas id="astrolabe-canvas"></canvas>
+
+        <!-- Boss Intro Banner -->
+        <div id="boss-banner" class="boss-banner hidden">
+          <span class="boss-eyebrow">✦ 蚀日降临 · ECLIPSE TRIAL ✦</span>
+          <h3 id="boss-banner-title">蚀月之瞳</h3>
+          <p id="boss-banner-sub"></p>
+        </div>
+
+        <!-- Contextual Guide Hint -->
+        <div id="hud-hint-strip" class="hint-strip hidden"></div>
+
+        <!-- Mobile-friendly Law Detail Popover -->
+        <div id="law-popover" class="law-popover hidden" role="status"></div>
+      </main>
+
+      <!-- Bottom Control Dock -->
+      <footer class="hud-bottom">
+        <!-- Selected Relic Floating Inspector & Micro-Tuner (docks cleanly above tray on tall screens, overlays tray on compact screens) -->
+        <div id="relic-inspector" class="relic-inspector hidden">
+          <div class="inspector-head">
+            <div class="inspector-text">
+              <strong id="inspector-name">鎏金折光镜 · 135°</strong>
+              <span id="inspector-desc">反射光束并使其星辉 ×1.35</span>
+            </div>
+            <button id="btn-close-inspector" type="button" class="mini-btn mini-btn-close" title="收起面板" aria-label="收起面板">✕</button>
+          </div>
+          <div class="inspector-btns">
+            <div id="inspector-angle-controls" class="angle-btn-group">
+              <button id="btn-nudge-left" type="button" class="mini-btn" title="逆时针微调 15°">↺15°</button>
+              <button id="btn-smart-aim" type="button" class="mini-btn mini-btn-gold" title="智能对准圣杯/星晶 (连点切换目标)">✦对准</button>
+              <button id="btn-nudge-right" type="button" class="mini-btn" title="顺时针微调 15°">↻15°</button>
+            </div>
+            <button id="btn-recall-relic" type="button" class="mini-btn mini-btn-dim" title="收回秘宝匣">收回</button>
+          </div>
+        </div>
+
+        <div id="relic-tray-wrap" class="relic-tray-wrap">
+          <div id="relic-tray" class="relic-tray" aria-label="秘宝匣"></div>
+        </div>
+
+        <div class="action-bar">
+          <button id="btn-rotate-ring" type="button" class="btn-brass-sm" title="顺时针旋转中环星盘 30° (快捷键 R)">
+            <span class="btn-ico">↻</span>
+            <span>转盘 30°</span>
+          </button>
+          <button id="btn-ignite" type="button" class="btn-ignite" title="发射日轮星芒脉冲 (快捷键 Space)">
+            <span class="ignite-main">✦ 燃光发射</span>
+            <small id="btn-ignite-sub">余 3 次 · 3连星芒</small>
+          </button>
+          <button id="btn-clear-board" type="button" class="btn-brass-sm" title="将盘面秘宝全部收回秘宝匣">
+            <span class="btn-ico">↺</span>
+            <span>收盘</span>
+          </button>
+        </div>
+      </footer>
+    </section>
+
+    <!-- ==================== CELESTIAL FORGE MODAL ==================== -->
+    <div id="modal-forge" class="modal-backdrop hidden" role="dialog" aria-modal="true">
+      <div class="modal-panel forge-panel">
+        <header class="modal-header">
+          <span class="modal-eyebrow">✦ 试炼凯旋 · CELESTIAL FORGE ✦</span>
+          <div class="forge-title-row">
+            <h3>星市锻造</h3>
+            <span id="forge-grade-pill" class="forge-grade-pill hidden"></span>
+          </div>
+          <p id="forge-clear-subtitle" class="modal-sub"></p>
+          <div id="forge-reward-breakdown" class="reward-chips"></div>
+        </header>
+
+        <div class="forge-wallet-bar">
+          <span id="forge-wallet-hint">免费任选 1 项 · 其余星尘加购</span>
+          <div class="forge-wallet-right">
+            <span id="forge-build-meta" class="forge-build-meta"></span>
+            <strong class="wallet-dust">✦ <span id="forge-dust-num">0</span></strong>
+          </div>
+        </div>
+
+        <div id="forge-cards" class="forge-cards"></div>
+
+        <footer class="modal-footer forge-footer">
+          <button id="btn-forge-reroll" type="button" class="btn-brass-sm">↻ 重铸秘匣</button>
+          <button id="btn-forge-next" type="button" class="btn-imperial-sm">启程 · 下一试炼 →</button>
+        </footer>
+      </div>
+    </div>
+
+    <!-- ==================== CODEX MODAL ==================== -->
+    <div id="modal-codex" class="modal-backdrop hidden" role="dialog" aria-modal="true">
+      <div class="modal-panel codex-panel">
+        <header class="modal-header">
+          <span class="modal-eyebrow">LUX ASTROLABE · COMPENDIUM</span>
+          <h3>琉璃秘典图鉴</h3>
+          <p class="modal-sub">七大天工光学秘宝（同款自动升阶融合至 III 阶）与八大星律圣谕</p>
+        </header>
+
+        <div class="codex-scroll">
+          <h4 class="codex-section-title">光学秘宝 · OPTICAL RELICS</h4>
+          <div id="codex-relic-grid" class="codex-grid"></div>
+
+          <h4 class="codex-section-title">星律圣谕 · CELESTIAL LAWS</h4>
+          <div id="codex-law-grid" class="codex-law-grid"></div>
+        </div>
+
+        <footer class="modal-footer">
+          <button id="btn-codex-close" type="button" class="btn-imperial-sm">合上秘典</button>
+        </footer>
+      </div>
+    </div>
+
+    <!-- ==================== VICTORY / GAMEOVER MODAL ==================== -->
+    <div id="modal-end" class="modal-backdrop hidden" role="dialog" aria-modal="true">
+      <div class="modal-panel end-panel">
+        <header class="modal-header">
+          <span id="end-badge" class="modal-eyebrow"></span>
+          <h3 id="end-title"></h3>
+        </header>
+
+        <div id="end-rank" class="end-rank-banner"></div>
+        <div id="end-stats" class="end-stats-grid"></div>
+
+        <footer class="modal-footer end-footer">
+          <button id="btn-end-endless" type="button" class="btn-imperial-sm hidden">✦ 踏入无尽星穹 (Stage 11+)</button>
+          <button id="btn-end-retry" type="button" class="btn-imperial-sm">再启新盘</button>
+          <button id="btn-end-title" type="button" class="btn-brass-sm">返回封面</button>
+        </footer>
+      </div>
+    </div>
+  </div>
+
+  <script src="./game.bundle.js"></script>
+</body>
+</html>

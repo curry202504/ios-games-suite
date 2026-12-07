@@ -1,0 +1,30 @@
+# Node & npm
+node_modules/
+npm-debug.log*
+*.log
+
+# Local adaptation staging (never push raw staging tree to CI repo)
+staging/
+
+# Native iOS build artifacts
+ios/App/Pods/
+ios/App/build/
+ios/App/.build/
+**/DerivedData/
+*.xcarchive
+*.ipa
+
+# Secrets & signing material
+*.p8
+*.p12
+*.mobileprovision
+secrets/
+.env
+*.local
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json

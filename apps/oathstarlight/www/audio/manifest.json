@@ -1,0 +1,13 @@
+{
+    "bgm":  {
+                "field":  "./audio/bgm_field.mp3",
+                "corridor":  "./audio/bgm_corridor.mp3",
+                "boss":  "./audio/bgm_boss.mp3",
+                "battle":  "./audio/bgm_battle.mp3",
+                "town":  "./audio/bgm_town.mp3",
+                "title":  "./audio/bgm_title.mp3",
+                "dungeon":  "./audio/bgm_dungeon.mp3",
+                "temple":  "./audio/bgm_temple.mp3"
+            },
+    "generatedAt":  "2026-12-05T07:47:15.1803497Z"
+}

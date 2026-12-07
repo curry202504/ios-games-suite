@@ -1,0 +1,200 @@
+name: Build & Upload Batch iOS App to App Store Connect
+
+on:
+  workflow_dispatch:
+    inputs:
+      app_slug:
+        description: 'Target app slug under apps/<slug>'
+        required: true
+        type: choice
+        options:
+          - luxastrolabe
+          - equilibriascale
+          - liuliscrew
+          - jadeatelier
+          - cloudward500
+          - sizzlenightmarket
+          - pachinkopaws
+          - luckypawslegion
+          - tilemahjong
+          - hanzipuzzle
+          - memepuzzle100
+          - tonguepoke
+          - harborauction
+          - rebornadventurer
+          - cinderveilarpg
+          - jellyjiangnan
+          - crabblocks
+          - starcompactor
+          - lanternborn
+          - oathstarlight
+          - driftisles
+      marketing_version:
+        description: 'App Store Version (e.g. 1.0)'
+        required: false
+        default: '1.0'
+      upload_to_testflight:
+        description: 'Upload .ipa to App Store Connect / TestFlight'
+        type: boolean
+        required: false
+        default: true
+
+jobs:
+  build-ios:
+    name: Build & Archive ${{ inputs.app_slug }} (macOS 15 + Xcode 26)
+    runs-on: macos-15
+    timeout-minutes: 45
+    defaults:
+      run:
+        working-directory: apps/${{ inputs.app_slug }}
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: 'npm'
+          cache-dependency-path: apps/${{ inputs.app_slug }}/package-lock.json
+
+      - name: Cache SwiftPM packages
+        uses: actions/cache@v4
+        with:
+          path: ~/Library/Caches/org.swift.swiftpm
+          key: ${{ runner.os }}-spm-${{ hashFiles('apps/*/package-lock.json') }}
+          restore-keys: |
+            ${{ runner.os }}-spm-
+
+      - name: Install dependencies & sync Capacitor iOS
+        run: |
+          npm ci
+          npx cap sync ios
+
+      - name: Select latest Xcode
+        run: |
+          ls -d /Applications/Xcode*.app || true
+          LATEST_XCODE=$(ls -d /Applications/Xcode_26*.app /Applications/Xcode_27*.app 2>/dev/null | sort -V | tail -n 1)
+          if [ -z "$LATEST_XCODE" ]; then
+            LATEST_XCODE="/Applications/Xcode.app"
+          fi
+          echo "Selecting $LATEST_XCODE"
+          sudo xcode-select -s "$LATEST_XCODE/Contents/Developer"
+          xcodebuild -version
+          xcodebuild -showsdks | grep -i iphoneos || true
+
+      - name: Prepare App Store Connect API Key (.p8)
+        env:
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ASC_PRIVATE_KEY_BASE64: ${{ secrets.ASC_PRIVATE_KEY_BASE64 }}
+        run: |
+          if [ -n "$ASC_PRIVATE_KEY_BASE64" ]; then
+            mkdir -p "$HOME/.appstoreconnect/private_keys"
+            KEY_PATH="$HOME/.appstoreconnect/private_keys/AuthKey_${ASC_KEY_ID}.p8"
+            echo "$ASC_PRIVATE_KEY_BASE64" | base64 --decode > "$KEY_PATH"
+            chmod 600 "$KEY_PATH"
+            echo "ASC_KEY_PATH=$KEY_PATH" >> "$GITHUB_ENV"
+          fi
+
+      - name: Resolve Swift Packages & Archive App
+        env:
+          TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+        run: |
+          set -o pipefail
+          BUILD_NUM=$((100 + ${{ github.run_number }}))
+          VERSION="${{ inputs.marketing_version }}"
+          ARCHIVE_PATH="$RUNNER_TEMP/${{ inputs.app_slug }}.xcarchive"
+
+          if [ -z "$TEAM_ID" ]; then
+            echo "::error::Missing secret APPLE_TEAM_ID."
+            exit 1
+          fi
+          if [ -z "$ASC_KEY_PATH" ] || [ -z "$ASC_KEY_ID" ] || [ -z "$ASC_ISSUER_ID" ]; then
+            echo "::error::Missing ASC_KEY_ID / ASC_ISSUER_ID / ASC_PRIVATE_KEY_BASE64."
+            exit 1
+          fi
+
+          echo "Archiving ${{ inputs.app_slug }} v${VERSION} (${BUILD_NUM}) with Automatic Cloud Signing..."
+          xcodebuild -project ios/App/App.xcodeproj \
+            -scheme App \
+            -configuration Release \
+            -destination "generic/platform=iOS" \
+            -archivePath "$ARCHIVE_PATH" \
+            MARKETING_VERSION="$VERSION" \
+            CURRENT_PROJECT_VERSION="$BUILD_NUM" \
+            DEVELOPMENT_TEAM="$TEAM_ID" \
+            CODE_SIGN_STYLE="Automatic" \
+            -allowProvisioningUpdates \
+            -authenticationKeyPath "$ASC_KEY_PATH" \
+            -authenticationKeyID "$ASC_KEY_ID" \
+            -authenticationKeyIssuerID "$ASC_ISSUER_ID" \
+            archive
+
+      - name: Verify PrivacyInfo.xcprivacy inside .xcarchive
+        run: |
+          ARCHIVE_PATH="$RUNNER_TEMP/${{ inputs.app_slug }}.xcarchive"
+          PRIV_FILE=$(find "$ARCHIVE_PATH" -name "PrivacyInfo.xcprivacy" -print -quit)
+          if [ -z "$PRIV_FILE" ]; then
+            echo "::error::PrivacyInfo.xcprivacy was NOT bundled into $ARCHIVE_PATH!"
+            exit 1
+          fi
+          echo "Verified PrivacyInfo.xcprivacy in archive: $PRIV_FILE"
+
+      - name: Export .ipa for App Store Connect
+        env:
+          TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+        run: |
+          ARCHIVE_PATH="$RUNNER_TEMP/${{ inputs.app_slug }}.xcarchive"
+          cat > "$RUNNER_TEMP/ExportOptions.plist" <<EOF
+          <?xml version="1.0" encoding="UTF-8"?>
+          <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+          <plist version="1.0">
+          <dict>
+            <key>method</key>
+            <string>app-store-connect</string>
+            <key>teamID</key>
+            <string>${TEAM_ID}</string>
+            <key>signingStyle</key>
+            <string>automatic</string>
+          </dict>
+          </plist>
+          EOF
+          xcodebuild -exportArchive \
+            -archivePath "$ARCHIVE_PATH" \
+            -exportOptionsPlist "$RUNNER_TEMP/ExportOptions.plist" \
+            -exportPath "$RUNNER_TEMP/export" \
+            -allowProvisioningUpdates \
+            -authenticationKeyPath "$ASC_KEY_PATH" \
+            -authenticationKeyID "$ASC_KEY_ID" \
+            -authenticationKeyIssuerID "$ASC_ISSUER_ID"
+          ls -lh "$RUNNER_TEMP/export"
+
+      - name: Upload .ipa to App Store Connect
+        if: ${{ inputs.upload_to_testflight }}
+        env:
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+        run: |
+          if [ -z "$ASC_KEY_PATH" ]; then
+            echo "::warning::Skipping upload because ASC_PRIVATE_KEY_BASE64 is not configured."
+            exit 0
+          fi
+          IPA_FILE=$(find "$RUNNER_TEMP/export" -name "*.ipa" | head -n 1)
+          echo "Uploading $IPA_FILE to App Store Connect..."
+          xcrun altool --upload-app \
+            --type ios \
+            --file "$IPA_FILE" \
+            --apiKey "$ASC_KEY_ID" \
+            --apiIssuer "$ASC_ISSUER_ID"
+
+      - name: Save .ipa build artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ inputs.app_slug }}-iOS-v${{ inputs.marketing_version }}-build${{ github.run_number }}
+          path: ${{ runner.temp }}/export/*.ipa
+          retention-days: 14
